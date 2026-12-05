@@ -1,12 +1,15 @@
 /**
  * MILEYM3DIA — Creator Toolbox 2.0
- * Modern, responsive, accessible directory frontend.
+ * Modern, responsive, accessible directory frontend with AI-Search command center.
  */
 
 import "./style.css";
 
 import {
   CATEGORY_DEFINITIONS,
+  TRENDING_TASKS,
+  getRelatedTools,
+  getCategories,
   normalizeCategory,
   normalizeDatabase,
   searchResources,
@@ -161,17 +164,61 @@ function renderHero(stats) {
     <section class="hero-section">
       <div class="container hero-content">
         <div class="hero-pill">
-          <span>⚡ Curated Creative Directory</span>
+          <span>⚡ MILEYM3DIA Creator Toolbox 2.0</span>
         </div>
 
         <h1 class="hero-title">
-          Build. <span class="highlight-red">Create.</span> <br>
-          <span class="highlight-purple">Scale Faster.</span>
+          Find Any <span class="highlight-purple">Creative & AI Tool</span> <br>
+          <span class="highlight-red">In Milliseconds.</span>
         </h1>
 
         <p class="hero-desc">
-          The open resource directory for music producers, video creators, digital designers, AI builders, and entrepreneurs. Instant searching, zero bloat, and verified links.
+          Instant discovery across <strong>${stats.total} curated creative resources</strong>, AI foundation models, video generators, audio splitters, coding agents, and workflow shortcuts. Zero ads. Verified links.
         </p>
+
+        <!-- ai-search.io style prominent command search center -->
+        <div class="hero-search-box">
+          <div class="hero-search-input-wrap">
+            <span class="hero-search-icon">🔍</span>
+            <input
+              type="text"
+              id="heroSearchInput"
+              class="hero-search-input"
+              placeholder="Search by task, tool name, or alternative (e.g., 'text to video', 'voice clone', 'midjourney alternative')..."
+              value="${escapeHTML(state.search)}"
+              autocomplete="off"
+              aria-label="Search all tools and tasks"
+            />
+            ${state.search ? `
+              <button class="hero-search-clear" id="heroClearBtn" aria-label="Clear search">✕</button>
+            ` : ''}
+            <div class="hero-search-action-wrap">
+              <span class="hero-search-kbd">/</span>
+            </div>
+          </div>
+
+          <!-- Trending / Quick Task Pills -->
+          <div class="trending-tasks-wrap">
+            <span class="trending-tasks-label">🔥 Quick Tasks:</span>
+            <div class="trending-tasks-list">
+              ${TRENDING_TASKS.map(task => {
+                const isActive = task.pricing
+                  ? state.pricing === task.pricing && !state.search
+                  : state.search.toLowerCase() === (task.query || "").toLowerCase();
+                return `
+                  <button
+                    class="trending-chip ${isActive ? 'active' : ''}"
+                    ${task.query ? `data-task-query="${escapeHTML(task.query)}"` : ''}
+                    ${task.pricing ? `data-task-pricing="${escapeHTML(task.pricing)}"` : ''}
+                    type="button"
+                  >
+                    ${escapeHTML(task.label)}
+                  </button>
+                `;
+              }).join("")}
+            </div>
+          </div>
+        </div>
 
         <div class="stats-row">
           <div class="stat-item">
@@ -179,12 +226,16 @@ function renderHero(stats) {
             <span class="stat-lbl">Curated Tools</span>
           </div>
           <div class="stat-item">
-            <span class="stat-val color-blue">${stats.openSource}</span>
-            <span class="stat-lbl">Open Source</span>
+            <span class="stat-val color-blue">${stats.aiCount || 95}</span>
+            <span class="stat-lbl">AI & Generative</span>
           </div>
           <div class="stat-item">
             <span class="stat-val color-purple">${stats.free + stats.freemium}</span>
             <span class="stat-lbl">Free & Freemium</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val color-lime">${stats.openSource}</span>
+            <span class="stat-lbl">Open Source</span>
           </div>
           <div class="stat-item">
             <span class="stat-val">${stats.verified}</span>
@@ -267,7 +318,7 @@ function renderControls(categories, subcategories) {
   const currentCategory = state.category;
 
   return `
-    <div class="controls-sticky-wrap">
+    <div class="controls-sticky-wrap" id="directoryControls">
       <div class="container">
         <!-- Category Tabs -->
         <div class="category-tabs-scroll" role="tablist" aria-label="Tool Categories">
@@ -311,7 +362,7 @@ function renderControls(categories, subcategories) {
               type="text"
               id="directorySearch"
               class="search-input"
-              placeholder="Search 320+ tools (press '/' to focus)..."
+              placeholder="Search 333+ tools, tasks, or alternatives..."
               value="${escapeHTML(state.search)}"
               aria-label="Search creator tools"
               autocomplete="off"
@@ -419,7 +470,7 @@ function renderToolCard(tool) {
               <h3 class="tool-name" title="${escapeHTML(tool.name)}">${escapeHTML(tool.name)}</h3>
               ${tool.verified ? `<span class="badge-verified" title="Verified official tool">✓</span>` : ''}
             </div>
-            <div class="tool-subcat">${escapeHTML(tool.subcategory)}</div>
+            <div class="tool-task-badge" title="Primary Capability">${escapeHTML(tool.primaryTask || tool.subcategory)}</div>
           </div>
         </div>
 
@@ -444,13 +495,16 @@ function renderToolCard(tool) {
       <div class="tool-card-footer">
         <div class="tool-badges">
           <span class="pricing-chip ${pricingClass}">${pricingLabel}</span>
+          ${tool.alternatives && tool.alternatives.length ? `
+            <span class="alt-hint-chip" title="Alternative to ${escapeHTML(tool.alternatives.join(', '))}">vs ${escapeHTML(tool.alternatives[0])}</span>
+          ` : ''}
         </div>
 
         <div class="card-actions">
           <button
             class="btn-icon-action"
             data-open-modal="${escapeHTML(tool.id)}"
-            title="View Details"
+            title="View Details & Alternatives"
             aria-label="View details for ${escapeHTML(tool.name)}"
           >
             ⓘ
@@ -493,7 +547,10 @@ function renderToolRow(tool) {
         <div class="row-name-line">
           <span class="row-name">${escapeHTML(tool.name)}</span>
           ${tool.verified ? `<span class="badge-verified" title="Verified tool">✓</span>` : ''}
-          <span class="chip-tag">${escapeHTML(tool.subcategory)}</span>
+          <span class="tool-task-badge">${escapeHTML(tool.primaryTask || tool.subcategory)}</span>
+          ${tool.alternatives && tool.alternatives.length ? `
+            <span class="alt-hint-chip">vs ${escapeHTML(tool.alternatives[0])}</span>
+          ` : ''}
         </div>
         <p class="row-desc">${escapeHTML(tool.description)}</p>
       </div>
@@ -547,6 +604,7 @@ function renderModal() {
   const colors = getAvatarColors(tool.category);
   const pricingLabel = getPricingLabel(tool.pricing, tool.openSource);
   const initials = getInitials(tool.name);
+  const relatedTools = getRelatedTools(state.resources, tool, 4);
 
   return `
     <div class="modal-backdrop" id="modalBackdrop" role="presentation">
@@ -567,7 +625,7 @@ function renderModal() {
                 ${tool.verified ? `<span class="badge-verified" title="Verified tool">✓</span>` : ''}
               </h2>
               <div class="modal-subcat">
-                ${escapeHTML(CATEGORY_DEFINITIONS[tool.category]?.label || tool.category)} → ${escapeHTML(tool.subcategory)}
+                ${escapeHTML(CATEGORY_DEFINITIONS[tool.category]?.label || tool.category)} → ${escapeHTML(tool.primaryTask || tool.subcategory)}
               </div>
             </div>
           </div>
@@ -583,6 +641,10 @@ function renderModal() {
 
           <div class="modal-meta-grid">
             <div class="modal-meta-cell">
+              <span class="meta-lbl">Primary Task</span>
+              <span class="meta-val">${escapeHTML(tool.primaryTask || tool.subcategory)}</span>
+            </div>
+            <div class="modal-meta-cell">
               <span class="meta-lbl">Pricing Model</span>
               <span class="meta-val">${pricingLabel}</span>
             </div>
@@ -594,17 +656,50 @@ function renderModal() {
               <span class="meta-lbl">License</span>
               <span class="meta-val">${tool.openSource ? 'Open Source' : 'Proprietary'}</span>
             </div>
-            <div class="modal-meta-cell">
-              <span class="meta-lbl">Verified</span>
-              <span class="meta-val">${tool.lastVerified || 'Active'}</span>
-            </div>
           </div>
+
+          ${tool.alternatives && tool.alternatives.length ? `
+            <div>
+              <div class="modal-section-heading">Direct Alternatives to</div>
+              <div class="tool-tags-row" style="height: auto;">
+                ${tool.alternatives.map(alt => `
+                  <span class="alt-tag-chip">vs ${escapeHTML(alt)}</span>
+                `).join("")}
+              </div>
+            </div>
+          ` : ''}
 
           ${tool.tags && tool.tags.length ? `
             <div>
-              <div class="modal-section-heading">Keywords & Capabilities</div>
+              <div class="modal-section-heading">Capabilities & Keywords</div>
               <div class="tool-tags-row" style="height: auto;">
                 ${tool.tags.map(t => `<span class="chip-tag">${escapeHTML(t)}</span>`).join("")}
+              </div>
+            </div>
+          ` : ''}
+
+          <!-- Similar & Alternative Discovery Cards (ai-search.io style) -->
+          ${relatedTools.length ? `
+            <div class="modal-related-section">
+              <div class="modal-section-heading">Similar Tools & Alternatives</div>
+              <div class="modal-related-grid">
+                ${relatedTools.map(rel => {
+                  const rColors = getAvatarColors(rel.category);
+                  const rInitials = getInitials(rel.name);
+                  const rPricing = getPricingLabel(rel.pricing, rel.openSource);
+                  return `
+                    <div class="modal-related-card" data-open-modal="${escapeHTML(rel.id)}">
+                      <div class="modal-related-avatar" style="background: ${rColors.bg}; color: ${rColors.color};">
+                        ${rInitials}
+                      </div>
+                      <div class="modal-related-info">
+                        <div class="modal-related-name">${escapeHTML(rel.name)}</div>
+                        <div class="modal-related-task">${escapeHTML(rel.primaryTask || rel.subcategory)}</div>
+                      </div>
+                      <span class="modal-related-pricing">${rPricing}</span>
+                    </div>
+                  `;
+                }).join("")}
               </div>
             </div>
           ` : ''}
@@ -670,7 +765,7 @@ function renderFooter() {
    MAIN RENDER CYCLE
 -------------------------------------------------- */
 
-function render() {
+function render(focusTarget = null) {
   const stats = getStats(state.resources);
   const categories = getCategories(state.resources);
   const subcategories = getSubcategories(state.resources, state.category);
@@ -696,7 +791,7 @@ function render() {
   app.innerHTML = `
     ${renderHeader(stats)}
     <main id="main-content">
-      ${!state.search && state.category === 'all' && !state.favoritesOnly ? renderHero(stats) : ''}
+      ${state.category === 'all' && !state.favoritesOnly ? renderHero(stats) : ''}
       ${!state.search && state.category === 'all' && !state.favoritesOnly ? renderOriginals() : ''}
 
       <section class="directory-section">
@@ -709,7 +804,7 @@ function render() {
               ${state.search ? ` for "<em>${escapeHTML(state.search)}</em>"` : ''}
             </span>
             ${(state.search || state.category !== 'all' || state.subcategory !== 'all' || state.pricing !== 'all' || state.platform !== 'all' || state.favoritesOnly) ? `
-              <button class="btn-reset-filters" id="resetAllFiltersBtn">Clear filters</button>
+              <button class="btn-reset-filters" id="resetAllFiltersBtn">Clear all filters</button>
             ` : ''}
           </div>
 
@@ -746,14 +841,14 @@ function render() {
     ${renderModal()}
   `;
 
-  bindEvents();
+  bindEvents(focusTarget);
 }
 
 /* --------------------------------------------------
    EVENT BINDING & INTERACTIONS
 -------------------------------------------------- */
 
-function bindEvents() {
+function bindEvents(focusTarget = null) {
   // Brand Home Click
   document.querySelector("#brandHomeBtn")?.addEventListener("click", e => {
     e.preventDefault();
@@ -800,25 +895,60 @@ function bindEvents() {
     });
   });
 
-  // Search Input
+  // Trending Task Chips (Hero quick tasks)
+  document.querySelectorAll("[data-task-query], [data-task-pricing]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const query = btn.dataset.taskQuery;
+      const pricing = btn.dataset.taskPricing;
+      if (pricing) {
+        state.pricing = state.pricing === pricing ? "all" : pricing;
+        state.search = "";
+      } else if (query) {
+        state.search = state.search.toLowerCase() === query.toLowerCase() ? "" : query;
+        state.pricing = "all";
+      }
+      state.category = "all";
+      state.subcategory = "all";
+      state.favoritesOnly = false;
+      state.page = 1;
+      render();
+      document.querySelector("#directoryControls")?.scrollIntoView({ behavior: "smooth" });
+    });
+  });
+
+  // Hero Search Input
+  const heroSearchInput = document.querySelector("#heroSearchInput");
+  heroSearchInput?.addEventListener("input", e => {
+    state.search = e.target.value;
+    state.page = 1;
+    render("hero");
+  });
+  heroSearchInput?.addEventListener("keydown", e => {
+    if (e.key === "Enter") {
+      document.querySelector("#directoryControls")?.scrollIntoView({ behavior: "smooth" });
+    }
+  });
+
+  // Hero Clear Search
+  document.querySelector("#heroClearBtn")?.addEventListener("click", () => {
+    state.search = "";
+    state.page = 1;
+    render("hero");
+  });
+
+  // Directory Search Input
   const searchInput = document.querySelector("#directorySearch");
   searchInput?.addEventListener("input", e => {
     state.search = e.target.value;
     state.page = 1;
-    render();
-    // Maintain focus & cursor position after render
-    const inputNow = document.querySelector("#directorySearch");
-    if (inputNow) {
-      inputNow.focus();
-      inputNow.setSelectionRange(inputNow.value.length, inputNow.value.length);
-    }
+    render("directory");
   });
 
   // Clear Search Button
   document.querySelector("#clearSearchBtn")?.addEventListener("click", () => {
     state.search = "";
     state.page = 1;
-    render();
+    render("directory");
   });
 
   // Dropdown Filters
@@ -885,7 +1015,7 @@ function bindEvents() {
     render();
   });
 
-  // Modal Open Buttons
+  // Modal Open Buttons (Cards, rows, and related cards inside modal)
   document.querySelectorAll("[data-open-modal]").forEach(btn => {
     btn.addEventListener("click", () => {
       const toolId = btn.dataset.openModal;
@@ -898,6 +1028,21 @@ function bindEvents() {
   document.querySelector("#modalBackdrop")?.addEventListener("click", e => {
     if (e.target.id === "modalBackdrop") closeModal();
   });
+
+  // Restore focus if instructed
+  if (focusTarget === "hero") {
+    const el = document.querySelector("#heroSearchInput");
+    if (el) {
+      el.focus();
+      el.setSelectionRange(el.value.length, el.value.length);
+    }
+  } else if (focusTarget === "directory") {
+    const el = document.querySelector("#directorySearch");
+    if (el) {
+      el.focus();
+      el.setSelectionRange(el.value.length, el.value.length);
+    }
+  }
 }
 
 function openModal(toolId) {
@@ -923,8 +1068,13 @@ window.addEventListener("keydown", e => {
   // '/' to focus search (when not already in an input)
   if (e.key === "/" && document.activeElement?.tagName !== "INPUT") {
     e.preventDefault();
-    const search = document.querySelector("#directorySearch");
-    search?.focus();
+    const heroSearch = document.querySelector("#heroSearchInput");
+    const dirSearch = document.querySelector("#directorySearch");
+    if (heroSearch && window.scrollY < 300) {
+      heroSearch.focus();
+    } else if (dirSearch) {
+      dirSearch.focus();
+    }
   }
 });
 

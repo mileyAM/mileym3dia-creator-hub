@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "name": "MILEYM3DIA Creator Hub",
-  "updatedAt": "2026-11-18T06:01:10.993803+00:00",
-  "count": 320,
+  "updatedAt": "2026-11-18T08:34:05.745336+00:00",
+  "count": 333,
   "resources": [
     {
       "id": "capcut",
@@ -25,7 +25,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "davinci-resolve",
@@ -48,7 +49,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "handbrake",
@@ -74,7 +76,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "kdenlive",
@@ -101,7 +104,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "losslesscut",
@@ -124,7 +128,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "openshot",
@@ -150,7 +155,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "shotcut",
@@ -176,7 +182,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "auto-editor",
@@ -199,7 +206,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "editly",
@@ -222,7 +230,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "ffmpeg",
@@ -247,7 +256,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "moviepy",
@@ -270,7 +280,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "remotion",
@@ -293,7 +304,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "clipchamp",
@@ -316,7 +328,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "kapwing",
@@ -339,7 +352,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "opencut",
@@ -362,7 +376,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "veed-io",
@@ -385,7 +400,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "cap",
@@ -408,7 +424,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "sharex",
@@ -431,7 +448,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "canva",
@@ -454,7 +472,8 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "clipdrop",
@@ -477,7 +496,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "excalidraw",
@@ -500,7 +520,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "figma",
@@ -523,7 +544,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "gimp",
@@ -550,7 +572,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "photopea",
@@ -573,7 +596,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcf7 Photo & Graphics Editor"
     },
     {
       "id": "rembg",
@@ -596,7 +620,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "remove-bg",
@@ -619,7 +644,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "unsplash",
@@ -642,7 +668,8 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "upscayl",
@@ -669,7 +696,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "adobe-firefly",
@@ -692,7 +720,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "flux",
@@ -715,7 +744,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "ideogram",
@@ -738,7 +768,8 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "leonardo-ai",
@@ -761,7 +792,8 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "midjourney",
@@ -784,7 +816,8 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "audacity",
@@ -807,7 +840,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "descript",
@@ -830,7 +864,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "riverside",
@@ -853,7 +888,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "zencastr",
@@ -876,7 +912,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "audiobookshelf",
@@ -899,7 +936,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfb5 AI Music Gen"
     },
     {
       "id": "buzzsprout",
@@ -922,7 +960,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "castopod",
@@ -945,7 +984,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "podcastfy",
@@ -968,7 +1008,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "redcircle",
@@ -991,7 +1032,8 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "spotify-for-creators",
@@ -1014,7 +1056,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "transistor-fm",
@@ -1037,7 +1080,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "epidemic-sound",
@@ -1060,7 +1104,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "freesound",
@@ -1083,7 +1128,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "uppbeat",
@@ -1106,7 +1152,8 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "adobe-podcast",
@@ -1131,7 +1178,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "auphonic",
@@ -1154,7 +1202,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "spleeter",
@@ -1177,7 +1226,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "ultimate-vocal-remover",
@@ -1200,7 +1250,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Vocal & Stem Splitter"
     },
     {
       "id": "meld-studio",
@@ -1223,7 +1274,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "obs-studio",
@@ -1250,7 +1302,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "owncast",
@@ -1273,7 +1326,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "streamlabs",
@@ -1296,7 +1350,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "vdo-ninja",
@@ -1319,7 +1374,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "bitfocus-companion",
@@ -1342,7 +1398,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "nightbot",
@@ -1365,7 +1422,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "phantombot",
@@ -1388,7 +1446,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "streamer-bot",
@@ -1411,7 +1470,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "streamelements",
@@ -1434,7 +1494,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "buffer",
@@ -1457,7 +1518,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "later",
@@ -1480,7 +1542,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "loomly",
@@ -1503,7 +1566,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "metricool",
@@ -1526,7 +1590,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "mixpost",
@@ -1549,7 +1614,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "postiz",
@@ -1572,7 +1638,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "repurpose-io",
@@ -1595,7 +1662,8 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "social-blade",
@@ -1618,7 +1686,8 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "tubebuddy",
@@ -1641,7 +1710,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "vidiq",
@@ -1664,7 +1734,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "viewstats",
@@ -1687,7 +1758,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "matomo",
@@ -1710,7 +1782,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "plausible-analytics",
@@ -1733,7 +1806,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "umami",
@@ -1756,7 +1830,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "buy-me-a-coffee",
@@ -1779,7 +1854,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "gumroad",
@@ -1802,7 +1878,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "ko-fi",
@@ -1825,7 +1902,8 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "patreon",
@@ -1848,7 +1926,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "courselit",
@@ -1871,7 +1950,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "fourthwall",
@@ -1894,7 +1974,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "kajabi",
@@ -1917,7 +1998,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "lemon-squeezy",
@@ -1940,7 +2022,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "payhip",
@@ -1963,7 +2046,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "teachable",
@@ -1986,7 +2070,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "thinkific",
@@ -2009,7 +2094,8 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "whop",
@@ -2032,7 +2118,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "collabstr",
@@ -2055,7 +2142,8 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "passionfruit",
@@ -2078,7 +2166,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "sponsorkit",
@@ -2101,7 +2190,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "dub",
@@ -2124,7 +2214,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udd17 Link-in-Bio Hub"
     },
     {
       "id": "linkstack",
@@ -2147,7 +2238,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udd17 Link-in-Bio Hub"
     },
     {
       "id": "linktree",
@@ -2170,7 +2262,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udd17 Link-in-Bio Hub"
     },
     {
       "id": "littlelink",
@@ -2193,7 +2286,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udd17 Link-in-Bio Hub"
     },
     {
       "id": "openbio",
@@ -2216,7 +2310,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udd17 Link-in-Bio Hub"
     },
     {
       "id": "beehiiv",
@@ -2239,7 +2334,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "billionmail",
@@ -2262,7 +2358,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "buttondown",
@@ -2285,7 +2382,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "ghost",
@@ -2308,7 +2406,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "kit",
@@ -2331,7 +2430,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "listmonk",
@@ -2354,7 +2454,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "mautic",
@@ -2377,7 +2478,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "plunk",
@@ -2400,7 +2502,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "substack",
@@ -2423,13 +2526,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "heygen",
       "name": "HeyGen",
       "description": "HeyGen \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2446,13 +2550,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "kling-ai",
       "name": "Kling AI",
       "description": "Kling AI \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2469,13 +2574,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "opus-clip",
       "name": "Opus Clip",
       "description": "Opus Clip \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2494,13 +2600,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "pika",
       "name": "Pika",
       "description": "Pika \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2517,13 +2624,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "runway",
       "name": "Runway",
       "description": "Runway \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2540,13 +2648,14 @@
       "verified": false,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": null
+      "lastVerified": null,
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "videolingo",
       "name": "VideoLingo",
       "description": "VideoLingo \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2563,13 +2672,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "wan",
       "name": "Wan",
       "description": "Wan \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2586,13 +2696,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "chatterbox",
       "name": "Chatterbox",
       "description": "Chatterbox \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2609,13 +2720,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "elevenlabs",
       "name": "ElevenLabs",
       "description": "ElevenLabs \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2632,13 +2744,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "fish-speech",
       "name": "Fish Speech",
       "description": "Fish Speech \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2655,13 +2768,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udf99\ufe0f Voice Cloning & TTS"
     },
     {
       "id": "gpt-sovits",
       "name": "GPT-SoVITS",
       "description": "GPT-SoVITS \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2678,13 +2792,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "openvoice",
       "name": "OpenVoice",
       "description": "OpenVoice \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2701,13 +2816,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udf99\ufe0f Voice Cloning & TTS"
     },
     {
       "id": "whisper",
       "name": "Whisper",
       "description": "Whisper \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2724,13 +2840,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "whisper-cpp",
       "name": "whisper.cpp",
       "description": "whisper.cpp \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2747,13 +2864,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "ace-step",
       "name": "ACE-Step",
       "description": "ACE-Step \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2770,13 +2888,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "suno",
       "name": "Suno",
       "description": "Suno \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2793,13 +2912,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "udio",
       "name": "Udio",
       "description": "Udio \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2816,13 +2936,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "subtitle-edit",
       "name": "Subtitle Edit",
       "description": "Subtitle Edit \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2839,13 +2960,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "whisperx",
       "name": "WhisperX",
       "description": "WhisperX \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2862,13 +2984,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "comfyui",
       "name": "ComfyUI",
       "description": "ComfyUI \u2014 discovered in AI Content Tools.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Content Tools",
       "tags": [],
       "pricing": {
@@ -2885,7 +3008,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "chatwoot",
@@ -2908,7 +3032,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "circle",
@@ -2931,7 +3056,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "discourse",
@@ -2954,7 +3080,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "discord",
@@ -2977,7 +3104,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "forem",
@@ -3000,7 +3128,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "geneva",
@@ -3023,7 +3152,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "mighty-networks",
@@ -3046,7 +3176,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "skool",
@@ -3069,7 +3200,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "answer-socrates",
@@ -3092,7 +3224,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "exploding-topics",
@@ -3115,7 +3248,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "google-trends",
@@ -3138,7 +3272,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "keyword-tool",
@@ -3161,7 +3296,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "rapidtags",
@@ -3184,7 +3320,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "semrush",
@@ -3207,7 +3344,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "surfer-seo",
@@ -3230,7 +3368,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "airtable",
@@ -3253,7 +3392,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "appflowy",
@@ -3276,7 +3416,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "celtx",
@@ -3299,7 +3440,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "clickup",
@@ -3322,7 +3464,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "eagle",
@@ -3348,7 +3491,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "notion",
@@ -3371,7 +3515,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "obsidian",
@@ -3396,7 +3541,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "trello",
@@ -3421,13 +3567,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:lucky-verma/awesome-creator-tools",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "moneyprinterturbo",
       "name": "MoneyPrinterTurbo",
       "description": "MoneyPrinterTurbo \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3444,13 +3591,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "moneyprinter",
       "name": "MoneyPrinter",
       "description": "MoneyPrinter \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3467,13 +3615,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "shortgpt",
       "name": "ShortGPT",
       "description": "ShortGPT \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3490,13 +3639,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "redditvideomakerbot",
       "name": "RedditVideoMakerBot",
       "description": "RedditVideoMakerBot \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3513,13 +3663,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "narratoai",
       "name": "NarratoAI",
       "description": "NarratoAI \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3536,13 +3687,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "moneyprinterplus",
       "name": "MoneyPrinterPlus",
       "description": "MoneyPrinterPlus \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3559,13 +3711,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "pixelle-video",
       "name": "Pixelle-Video",
       "description": "Pixelle-Video \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3582,13 +3735,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "short-video-factory",
       "name": "short-video-factory",
       "description": "short-video-factory \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3605,13 +3759,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "video-materials-autogen-workstation",
       "name": "Video-Materials-AutoGEN-Workstation",
       "description": "Video-Materials-AutoGEN-Workstation \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3628,13 +3783,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "openmontage",
       "name": "OpenMontage",
       "description": "OpenMontage \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3651,13 +3807,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "openstory",
       "name": "OpenStory",
       "description": "OpenStory \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3674,13 +3831,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "yumcut",
       "name": "YumCut",
       "description": "YumCut \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3697,13 +3855,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "ai-youtube-shorts-generator",
       "name": "AI YouTube Shorts Generator",
       "description": "AI YouTube Shorts Generator \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3720,13 +3879,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "open-generative-ai",
       "name": "Open-Generative-AI",
       "description": "Open-Generative-AI \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3743,13 +3903,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "clippedai",
       "name": "ClippedAI",
       "description": "ClippedAI \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3766,13 +3927,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "muapi-cli",
       "name": "muapi-cli",
       "description": "muapi-cli \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3789,13 +3951,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "infinite-canvas",
       "name": "infinite-canvas",
       "description": "infinite-canvas \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3812,13 +3975,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "ralphy",
       "name": "ralphy",
       "description": "ralphy \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3835,13 +3999,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "ai-video-replicate",
       "name": "AI-video-Replicate",
       "description": "AI-video-Replicate \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3858,13 +4023,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "nexior",
       "name": "Nexior",
       "description": "Nexior \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3881,13 +4047,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "clipforge",
       "name": "clipforge",
       "description": "clipforge \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3904,13 +4071,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "wan-3-0-api",
       "name": "Wan-3.0-API",
       "description": "Wan-3.0-API \u2014 discovered in One-Click Video Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "One-Click Video Generation",
       "tags": [],
       "pricing": {
@@ -3927,13 +4095,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "open-sora",
       "name": "Open-Sora",
       "description": "Open-Sora \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -3950,13 +4119,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "wan2-1",
       "name": "Wan2.1",
       "description": "Wan2.1 \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -3973,13 +4143,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "framepack",
       "name": "FramePack",
       "description": "FramePack \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -3996,13 +4167,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "cogvideo",
       "name": "CogVideo",
       "description": "CogVideo \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4019,13 +4191,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "hunyuanvideo",
       "name": "HunyuanVideo",
       "description": "HunyuanVideo \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4042,13 +4215,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "hunyuanvideo-1-5",
       "name": "HunyuanVideo-1.5",
       "description": "HunyuanVideo-1.5 \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4065,13 +4239,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "animatediff",
       "name": "AnimateDiff",
       "description": "AnimateDiff \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4088,13 +4263,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "diffusers",
       "name": "diffusers",
       "description": "diffusers \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4111,13 +4287,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "lance",
       "name": "Lance",
       "description": "Lance \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4134,13 +4311,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "sana",
       "name": "Sana",
       "description": "Sana \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4157,13 +4335,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "helios",
       "name": "Helios",
       "description": "Helios \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4182,13 +4361,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "vllm-omni",
       "name": "vllm-omni",
       "description": "vllm-omni \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4205,13 +4385,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "cosmos-predict2-5",
       "name": "Cosmos-Predict2.5",
       "description": "Cosmos-Predict2.5 \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4228,13 +4409,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "lightx2v",
       "name": "LightX2V",
       "description": "LightX2V \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4251,13 +4433,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "ltx-video-mac",
       "name": "ltx-video-mac",
       "description": "ltx-video-mac \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4276,13 +4459,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "daihuo-jianshou",
       "name": "daihuo-jianshou",
       "description": "daihuo-jianshou \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4299,13 +4483,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "stable-diffusion",
       "name": "Stable-Diffusion",
       "description": "Stable-Diffusion \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4322,13 +4507,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "video-clipforge",
       "name": "video-clipforge",
       "description": "video-clipforge \u2014 discovered in AI Text-to-Video Models.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Text-to-Video Models",
       "tags": [],
       "pricing": {
@@ -4345,7 +4531,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "social-auto-upload",
@@ -4368,7 +4555,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "video-mover",
@@ -4391,7 +4579,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "brightbean-studio",
@@ -4414,7 +4603,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "ytb2bili",
@@ -4437,7 +4627,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "postbot",
@@ -4460,7 +4651,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "social-media-kit",
@@ -4483,7 +4675,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "post4u",
@@ -4506,7 +4699,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "free-ai-social-media-scheduler",
@@ -4529,7 +4723,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "trypost",
@@ -4552,7 +4747,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "socialclaw",
@@ -4575,7 +4771,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "mediacrawler",
@@ -4598,7 +4795,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "tiktok-live-connector",
@@ -4621,7 +4819,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "pytok",
@@ -4644,7 +4843,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "parsehub",
@@ -4667,7 +4867,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "x-web-crawler",
@@ -4690,7 +4891,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "stormy-cookbook",
@@ -4713,7 +4915,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "tiktoklive",
@@ -4736,7 +4939,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "skraper",
@@ -4759,7 +4963,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "beav",
@@ -4782,7 +4987,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "krillinai",
@@ -4805,7 +5011,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "video-subtitle-remover",
@@ -4828,7 +5035,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcac Captions & Subtitles"
     },
     {
       "id": "faster-whisper",
@@ -4851,7 +5059,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "whisperlive",
@@ -4874,7 +5083,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "videocaptioner",
@@ -4897,7 +5107,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcac Captions & Subtitles"
     },
     {
       "id": "whispersubs",
@@ -4920,7 +5131,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "silhouette",
@@ -4945,7 +5157,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "arcsub",
@@ -4968,7 +5181,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "open-lyrics",
@@ -4991,7 +5205,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "open-dubbing",
@@ -5014,7 +5229,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "livetranslate",
@@ -5039,7 +5255,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "short-video-generator-ai",
@@ -5062,7 +5279,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcac Captions & Subtitles"
     },
     {
       "id": "haoone-app",
@@ -5085,7 +5303,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "suberase-translate-embed",
@@ -5108,7 +5327,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "smartsub",
@@ -5135,7 +5355,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "dub-studio",
@@ -5160,7 +5381,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "youdub-webui",
@@ -5183,7 +5405,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "hotclip",
@@ -5208,7 +5431,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "videohub",
@@ -5231,13 +5455,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83d\udcac Captions & Subtitles"
     },
     {
       "id": "open-ai-micro-drama-generator",
       "name": "Open-AI-Micro-Drama-Generator",
       "description": "Open-AI-Micro-Drama-Generator \u2014 discovered in AI Short Drama Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Short Drama Generation",
       "tags": [],
       "pricing": {
@@ -5254,13 +5479,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "huobao-drama",
       "name": "huobao-drama",
       "description": "huobao-drama \u2014 discovered in AI Short Drama Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Short Drama Generation",
       "tags": [],
       "pricing": {
@@ -5277,13 +5503,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "toonflow-app",
       "name": "Toonflow-app",
       "description": "Toonflow-app \u2014 discovered in AI Short Drama Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Short Drama Generation",
       "tags": [],
       "pricing": {
@@ -5300,13 +5527,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "arcreel",
       "name": "ArcReel",
       "description": "ArcReel \u2014 discovered in AI Short Drama Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Short Drama Generation",
       "tags": [],
       "pricing": {
@@ -5323,13 +5551,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "localminidrama",
       "name": "LocalMiniDrama",
       "description": "LocalMiniDrama \u2014 discovered in AI Short Drama Generation.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Short Drama Generation",
       "tags": [],
       "pricing": {
@@ -5346,7 +5575,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "bibigpt-v1",
@@ -5369,7 +5599,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "bilinote",
@@ -5392,7 +5623,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "ai-media2doc",
@@ -5415,13 +5647,14 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "aigcpanel",
       "name": "aigcpanel",
       "description": "aigcpanel \u2014 discovered in AI Digital Human.",
-      "category": "creator-tools",
+      "category": "ai",
       "subcategory": "AI Digital Human",
       "tags": [],
       "pricing": {
@@ -5438,7 +5671,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "helios-programmatic-video",
@@ -5463,7 +5697,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "ffmpeg-python",
@@ -5486,7 +5721,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "kinocut",
@@ -5509,7 +5745,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "pyav",
@@ -5532,7 +5769,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "libopenshot",
@@ -5555,7 +5793,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "etro",
@@ -5578,7 +5817,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "cliparr",
@@ -5601,7 +5841,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "premiere-pro-mcp",
@@ -5624,7 +5865,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "freecut",
@@ -5647,7 +5889,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "timeline-studio",
@@ -5670,7 +5913,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "wayshot",
@@ -5693,7 +5937,8 @@
       "verified": true,
       "featured": false,
       "source": "GitHub:JuneYaooo/awesome-ai-media",
-      "lastVerified": "2026-08-16"
+      "lastVerified": "2026-08-16",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "fontfam",
@@ -5721,7 +5966,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "notemplate",
@@ -5749,7 +5995,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "distrokid",
@@ -5779,7 +6026,8 @@
       "featured": true,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "beatstars",
@@ -5809,7 +6057,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "bandlab",
@@ -5839,7 +6088,8 @@
       "featured": true,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83c\udf9a\ufe0f Studio DAW & Recording"
     },
     {
       "id": "moises",
@@ -5871,7 +6121,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\u2702\ufe0f Vocal & Stem Splitter"
     },
     {
       "id": "landr",
@@ -5899,7 +6150,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83d\udd0c VST Plugins & Effects"
     },
     {
       "id": "notebooklm",
@@ -5929,7 +6181,8 @@
       "featured": true,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "gamma",
@@ -5957,7 +6210,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "krea-ai",
@@ -5985,7 +6239,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83c\udfac Text-to-Video"
     },
     {
       "id": "luma-dream-machine",
@@ -6014,7 +6269,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "google-fonts",
@@ -6042,7 +6298,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "coolors",
@@ -6072,7 +6329,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "penpot",
@@ -6100,7 +6358,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "undraw",
@@ -6128,7 +6387,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "stan-store",
@@ -6156,7 +6416,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83d\udd17 Link-in-Bio Hub"
     },
     {
       "id": "beacons",
@@ -6185,7 +6446,8 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\ud83d\udd17 Link-in-Bio Hub"
     },
     {
       "id": "framer",
@@ -6213,14 +6475,15 @@
       "featured": false,
       "verified": true,
       "source": "manual-curation",
-      "lastVerified": "2026-10-26"
+      "lastVerified": "2026-10-26",
+      "primaryTask": "\u26a1 Code Agent & IDE"
     },
     {
       "id": "mago-an-open-source-ai-video-studio-runs-locally-with-comfy",
       "name": "Mago, an open source AI video studio, runs locally with Comfy",
       "slug": "mago-an-open-source-ai-video-studio-runs-locally-with-comfy",
       "description": "I'm Alvaro, one of the founders of Mago. With my co-founder Alex (creator of Warpfusion, open source video to video), we built an open source AI video studio specialized in long form content and large volumes of video. It's a desktop app that you can run for free on your own GPU, that uses a portable ComfyUI or can be plugged into an existing Comfy setup. It handles both hybrid production (video to video, AI VFX) and full AI (microdramas, AI series for social etc). Back when Alex was working on Warpfusion, we were discussing making an app for \"real\" production, meaning hours of video, films, s",
-      "category": "video",
+      "category": "ai",
       "subcategory": "General",
       "tags": [
         "discovered"
@@ -6240,7 +6503,8 @@
       "featured": false,
       "verified": false,
       "source": "Hacker News (Show HN)",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "notes-on-watchmen",
@@ -6267,7 +6531,8 @@
       "featured": false,
       "verified": false,
       "source": "Hacker News (Show HN)",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "splice",
@@ -6298,7 +6563,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "loopcloud",
@@ -6329,7 +6595,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "soundtrap",
@@ -6361,7 +6628,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "native-instruments",
@@ -6393,7 +6661,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "arturia",
@@ -6425,7 +6694,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83d\udd0c VST Plugins & Effects"
     },
     {
       "id": "valhalla-dsp",
@@ -6457,7 +6727,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83d\udd0c VST Plugins & Effects"
     },
     {
       "id": "voxengo",
@@ -6488,7 +6759,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83d\udd0c VST Plugins & Effects"
     },
     {
       "id": "tunecore",
@@ -6518,7 +6790,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "adobe-premiere",
@@ -6549,7 +6822,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "after-effects",
@@ -6580,7 +6854,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "frame-io",
@@ -6612,7 +6887,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "adobe-photoshop",
@@ -6644,7 +6920,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83c\udfa8 Graphic Design"
     },
     {
       "id": "adobe-illustrator",
@@ -6675,7 +6952,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83d\udd37 Vector & Brand Design"
     },
     {
       "id": "pixlr",
@@ -6707,7 +6985,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83d\udcf7 Photo & Graphics Editor"
     },
     {
       "id": "blender",
@@ -6740,7 +7019,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83e\uddca 3D Modeling & Motion"
     },
     {
       "id": "spline",
@@ -6772,7 +7052,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83e\uddca 3D Modeling & Motion"
     },
     {
       "id": "chatgpt",
@@ -6808,7 +7089,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\u26a1 Code Agent & IDE"
     },
     {
       "id": "claude",
@@ -6841,7 +7123,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\u26a1 Code Agent & IDE"
     },
     {
       "id": "gemini",
@@ -6873,7 +7156,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\u26a1 Code Agent & IDE"
     },
     {
       "id": "perplexity",
@@ -6905,7 +7189,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "wordpress",
@@ -6936,7 +7221,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "shopify",
@@ -6968,7 +7254,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "printful",
@@ -6998,7 +7285,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "mailchimp",
@@ -7030,7 +7318,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "hootsuite",
@@ -7062,7 +7351,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "google-analytics",
@@ -7093,7 +7383,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "google-search-console",
@@ -7124,7 +7415,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "github",
@@ -7157,7 +7449,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\u26a1 Code Agent & IDE"
     },
     {
       "id": "vercel",
@@ -7188,7 +7481,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "netlify",
@@ -7218,7 +7512,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "lovable",
@@ -7249,7 +7544,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "bolt",
@@ -7280,7 +7576,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\ud83e\udd16 AI Assistant & Engine"
     },
     {
       "id": "cursor",
@@ -7313,7 +7610,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-addition",
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-06",
+      "primaryTask": "\u26a1 Code Agent & IDE"
     },
     {
       "id": "adobe-express",
@@ -7343,7 +7641,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "final-cut-pro",
@@ -7373,7 +7672,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "ecamm-live",
@@ -7403,7 +7703,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "sprout-social",
@@ -7432,7 +7733,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
     },
     {
       "id": "zapier",
@@ -7461,7 +7763,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "ifttt",
@@ -7490,7 +7793,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "otter",
@@ -7521,7 +7825,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "rev",
@@ -7552,7 +7857,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "fiverr",
@@ -7581,7 +7887,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "upwork",
@@ -7610,7 +7917,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83d\udcb5 Creator Monetization"
     },
     {
       "id": "convertkit",
@@ -7639,7 +7947,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83e\uddf0 Creator Utility"
     },
     {
       "id": "headliner",
@@ -7669,7 +7978,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "anchor",
@@ -7698,14 +8008,15 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "lumen5",
       "name": "Lumen5",
       "slug": "lumen5",
       "description": "AI video creation platform that turns articles into short videos.",
-      "category": "video",
+      "category": "ai",
       "subcategory": "Video Creation & Editing",
       "tags": [
         "ai",
@@ -7728,7 +8039,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "invideo",
@@ -7757,7 +8069,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "placeit",
@@ -7787,7 +8100,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "pexels",
@@ -7817,7 +8131,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "artlist",
@@ -7846,7 +8161,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "shutterstock",
@@ -7876,7 +8192,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83c\udfa7 Audio & Sound Design"
     },
     {
       "id": "synthesia",
@@ -7906,7 +8223,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\u2702\ufe0f Video Editing"
     },
     {
       "id": "murf",
@@ -7936,7 +8254,8 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83c\udf99\ufe0f Voice Cloning & TTS"
     },
     {
       "id": "plausible",
@@ -7965,6 +8284,550 @@
       "featured": true,
       "verified": true,
       "source": "curated-index",
+      "lastVerified": "2026-11-18",
+      "primaryTask": "\ud83d\udcc8 Growth & Analytics"
+    },
+    {
+      "id": "v0-by-vercel",
+      "name": "v0 by Vercel",
+      "slug": "v0-by-vercel",
+      "description": "Generative UI system that generates accessible, customizable React, Tailwind CSS, and HTML components from natural language prompts.",
+      "category": "ai",
+      "subcategory": "AI Coding & Development",
+      "primaryTask": "\u26a1 UI & Frontend Code Gen",
+      "alternatives": [
+        "bolt.new",
+        "lovable.dev",
+        "cursor"
+      ],
+      "tags": [
+        "generative-ui",
+        "react",
+        "tailwind",
+        "frontend",
+        "vercel",
+        "ai-code"
+      ],
+      "pricing": {
+        "type": "freemium",
+        "price": 20,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [
+        "tsx",
+        "jsx",
+        "html"
+      ],
+      "website": "https://v0.dev",
+      "download": "",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
+      "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "magnific-ai",
+      "name": "Magnific AI",
+      "slug": "magnific-ai",
+      "description": "Hallucinatory AI image upscaler and detail enhancer that can transform low-resolution graphics and renders into ultra-detailed 4K/8K illustrations.",
+      "category": "ai",
+      "subcategory": "Image AI",
+      "primaryTask": "\ud83e\uddf9 Image Upscaling & Detail Gen",
+      "alternatives": [
+        "topaz-gigapixel",
+        "krea-ai",
+        "midjourney"
+      ],
+      "tags": [
+        "upscaler",
+        "enhancer",
+        "hallucination",
+        "high-resolution",
+        "textures"
+      ],
+      "pricing": {
+        "type": "paid",
+        "price": 39,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [
+        "png",
+        "jpg",
+        "webp"
+      ],
+      "website": "https://magnific.ai",
+      "download": "",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
+      "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "grok-ai",
+      "name": "Grok",
+      "slug": "grok-ai",
+      "description": "Multimodal conversational AI model by xAI with real-time news access on X, uncensored creative writing, and native Flux photorealistic image generation.",
+      "category": "ai",
+      "subcategory": "AI Assistants",
+      "primaryTask": "\ud83e\udde0 Reasoning & Image Generation",
+      "alternatives": [
+        "chatgpt",
+        "claude",
+        "perplexity"
+      ],
+      "tags": [
+        "llm",
+        "xai",
+        "real-time",
+        "flux-image",
+        "reasoning"
+      ],
+      "pricing": {
+        "type": "paid",
+        "price": 8,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web",
+        "ios",
+        "android"
+      ],
+      "formats": [],
+      "website": "https://x.ai",
+      "download": "",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
+      "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "recraft-ai",
+      "name": "Recraft AI",
+      "slug": "recraft-ai",
+      "description": "Infinite canvas design tool powered by generative AI that creates editable vector art, brand illustrations, 3D icons, and complete style systems.",
+      "category": "ai",
+      "subcategory": "Design & Vector AI",
+      "primaryTask": "\ud83d\udd37 Vector & 3D Icon Gen",
+      "alternatives": [
+        "illustrator",
+        "figma",
+        "midjourney"
+      ],
+      "tags": [
+        "vector",
+        "svg",
+        "illustrations",
+        "brand-identity",
+        "3d-icons"
+      ],
+      "pricing": {
+        "type": "freemium",
+        "price": 20,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [
+        "svg",
+        "png",
+        "lottie"
+      ],
+      "website": "https://www.recraft.ai",
+      "download": "",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
+      "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "topaz-video-ai",
+      "name": "Topaz Video AI",
+      "slug": "topaz-video-ai",
+      "description": "Industry-standard desktop neural video upscaler, de-interlacer, motion deblurrer, and 60fps/120fps smooth frame interpolator used by professional film studios.",
+      "category": "video",
+      "subcategory": "Video Creation & Editing",
+      "primaryTask": "\ud83e\uddf9 Neural Video 4K/8K Upscale",
+      "alternatives": [
+        "da-vinci-resolve",
+        "premiere",
+        "capcut"
+      ],
+      "tags": [
+        "upscale",
+        "interpolation",
+        "slow-motion",
+        "restoration",
+        "60fps"
+      ],
+      "pricing": {
+        "type": "paid",
+        "price": 299,
+        "currency": "USD"
+      },
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "formats": [
+        "mp4",
+        "mov",
+        "prores"
+      ],
+      "website": "https://www.topazlabs.com/topaz-video-ai",
+      "download": "https://www.topazlabs.com/downloads",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
+      "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "lalal-ai",
+      "name": "LALAL.AI",
+      "slug": "lalal-ai",
+      "description": "High-precision AI stem splitter that extracts vocal, instrumental, drum, bass, piano, and synthesizer tracks from any audio or video with zero artifacting.",
+      "category": "music",
+      "subcategory": "Mixing & Mastering",
+      "primaryTask": "\u2702\ufe0f AI Stem & Vocal Splitter",
+      "alternatives": [
+        "moises-ai",
+        "audacity",
+        "bandlab"
+      ],
+      "tags": [
+        "stems",
+        "vocal-removal",
+        "instrumental",
+        "karaoke",
+        "sample-extraction"
+      ],
+      "pricing": {
+        "type": "freemium",
+        "price": 15,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web",
+        "macos",
+        "windows",
+        "ios",
+        "android"
+      ],
+      "formats": [
+        "wav",
+        "mp3",
+        "flac"
+      ],
+      "website": "https://www.lalal.ai",
+      "download": "",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
+      "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "viggle-ai",
+      "name": "Viggle AI",
+      "slug": "viggle-ai",
+      "description": "Controllable video character generation platform that allows creators to make any character perform any motion, dance, or choreography from reference clips.",
+      "category": "ai",
+      "subcategory": "AI Text-to-Video Models",
+      "primaryTask": "\ud83c\udfac Character Motion & Dance AI",
+      "alternatives": [
+        "runway",
+        "pika",
+        "luma-dream-machine"
+      ],
+      "tags": [
+        "character-animation",
+        "motion-transfer",
+        "physics",
+        "video-meme"
+      ],
+      "pricing": {
+        "type": "freemium",
+        "price": 9.99,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web",
+        "discord",
+        "ios"
+      ],
+      "formats": [
+        "mp4",
+        "gif"
+      ],
+      "website": "https://viggle.ai",
+      "download": "",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
+      "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "windsurf-ide",
+      "name": "Windsurf by Codeium",
+      "slug": "windsurf-ide",
+      "description": "Agentic AI code editor with Cascade flows that understands your entire repository, writes multi-file features autonomously, and runs commands.",
+      "category": "ai",
+      "subcategory": "AI Coding & Development",
+      "primaryTask": "\u26a1 Agentic IDE & Code Assistant",
+      "alternatives": [
+        "cursor",
+        "replit-agent",
+        "github-copilot"
+      ],
+      "tags": [
+        "ide",
+        "codeium",
+        "cascade",
+        "multi-file",
+        "copilot"
+      ],
+      "pricing": {
+        "type": "freemium",
+        "price": 15,
+        "currency": "USD"
+      },
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "formats": [],
+      "website": "https://codeium.com/windsurf",
+      "download": "https://codeium.com/windsurf/download",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
+      "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "replit-agent",
+      "name": "Replit Agent",
+      "slug": "replit-agent",
+      "description": "Autonomous full-stack software engineer that plans, architectures, writes code, configures databases, and deploys production cloud web applications from scratch.",
+      "category": "ai",
+      "subcategory": "AI Coding & Development",
+      "primaryTask": "\u26a1 Full-Stack Autonomous Builder",
+      "alternatives": [
+        "bolt.new",
+        "lovable.dev",
+        "cursor"
+      ],
+      "tags": [
+        "agent",
+        "autonomous",
+        "fullstack",
+        "cloud-ide",
+        "deployment"
+      ],
+      "pricing": {
+        "type": "paid",
+        "price": 25,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://replit.com",
+      "download": "",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
+      "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "photoroom-ai",
+      "name": "Photoroom",
+      "slug": "photoroom-ai",
+      "description": "AI commercial photo studio that instantly isolates products, removes backgrounds, adds studio lighting and shadows, and creates batch marketplace listings.",
+      "category": "design",
+      "subcategory": "Photo Editing",
+      "primaryTask": "\ud83d\udcf7 Product Photo & Studio Lights",
+      "alternatives": [
+        "photoshop",
+        "canva",
+        "clipdrop"
+      ],
+      "tags": [
+        "product-photography",
+        "background-removal",
+        "ecommerce",
+        "shadows"
+      ],
+      "pricing": {
+        "type": "freemium",
+        "price": 9.99,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web",
+        "ios",
+        "android"
+      ],
+      "formats": [
+        "png",
+        "jpg"
+      ],
+      "website": "https://www.photoroom.com",
+      "download": "",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
+      "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "voice-ai",
+      "name": "Voice.ai",
+      "slug": "voice-ai",
+      "description": "Real-time AI voice changer and vocal cloning engine for streaming, Discord, gaming, and podcasting with custom voice model training.",
+      "category": "ai",
+      "subcategory": "Voice & Audio AI",
+      "primaryTask": "\ud83c\udf99\ufe0f Real-Time Voice Changer",
+      "alternatives": [
+        "elevenlabs",
+        "murf-ai",
+        "descript"
+      ],
+      "tags": [
+        "voice-changer",
+        "streaming",
+        "real-time",
+        "vocal-clone",
+        "gaming"
+      ],
+      "pricing": {
+        "type": "freemium",
+        "price": 14.99,
+        "currency": "USD"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "ios",
+        "android"
+      ],
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "website": "https://voice.ai",
+      "download": "https://voice.ai/download",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
+      "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "soundraw-music",
+      "name": "Soundraw",
+      "slug": "soundraw-music",
+      "description": "AI generative music composition engine for content creators that lets you customize tempo, instruments, drop points, and mood with unlimited royalty-free licensing.",
+      "category": "music",
+      "subcategory": "AI Music",
+      "primaryTask": "\ud83c\udfb5 Generative Background Music",
+      "alternatives": [
+        "suno",
+        "udio",
+        "artlist"
+      ],
+      "tags": [
+        "generative-music",
+        "background-tracks",
+        "youtube-safe",
+        "royalty-free"
+      ],
+      "pricing": {
+        "type": "freemium",
+        "price": 16.99,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [
+        "wav",
+        "mp3",
+        "stems"
+      ],
+      "website": "https://soundraw.io",
+      "download": "",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
+      "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "hedra-character",
+      "name": "Hedra",
+      "slug": "hedra-character",
+      "description": "Foundation model for expressive video avatar creation. Generates realistic, emotionally expressive human video avatars synced directly with any audio voice track.",
+      "category": "ai",
+      "subcategory": "AI Digital Human",
+      "primaryTask": "\ud83c\udfac Expressive Avatar Generator",
+      "alternatives": [
+        "heygen",
+        "synthesia",
+        "runway"
+      ],
+      "tags": [
+        "avatar",
+        "lip-sync",
+        "character",
+        "talking-head",
+        "video-gen"
+      ],
+      "pricing": {
+        "type": "freemium",
+        "price": 10,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "website": "https://www.hedra.com",
+      "download": "",
+      "logo": "",
+      "openSource": false,
+      "featured": true,
+      "verified": true,
+      "source": "curated-premier",
       "lastVerified": "2026-11-18"
     }
   ]

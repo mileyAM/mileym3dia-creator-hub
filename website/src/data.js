@@ -1,61 +1,78 @@
 /**
  * MILEYM3DIA Creator Toolbox 2.0 — Data Layer
- * Clean, reactive, separate data management & normalization logic.
+ * Smart Search, Multi-Taxonomy Normalization & Alternatives Engine
  */
 
 export const CATEGORY_DEFINITIONS = {
   all: {
     id: "all",
-    label: "All Tools",
+    label: "All Directory",
     icon: "🧰",
     color: "#EF252C",
-    description: "The complete directory of creator software, utilities, and assets."
-  },
-  music: {
-    id: "music",
-    label: "Music & Audio",
-    icon: "🎵",
-    color: "#258DFF",
-    description: "DAWs, virtual instruments, plugins, mixing tools, sample libraries, and audio post-production."
-  },
-  video: {
-    id: "video",
-    label: "Video & Motion",
-    icon: "🎬",
-    color: "#EF252C",
-    description: "Video editing, motion graphics, screen recording, live streaming, and short-form video generation."
-  },
-  design: {
-    id: "design",
-    label: "Design & Graphics",
-    icon: "🎨",
-    color: "#8B38DC",
-    description: "Graphic design, vector illustration, photo editing, 3D assets, UI/UX tools, and stock media."
+    description: "The complete directory of 330+ creative software, AI tools, and workflow utilities."
   },
   ai: {
     id: "ai",
     label: "AI & Generative",
     icon: "🤖",
     color: "#D4F329",
-    description: "Generative AI assistants, voice cloners, automated video generation, model training, and prompts."
+    description: "State-of-the-art generative video, audio, image synthesis, coding agents, and foundation models."
+  },
+  music: {
+    id: "music",
+    label: "Music & Audio",
+    icon: "🎵",
+    color: "#258DFF",
+    description: "DAWs, virtual instruments, mixing tools, AI stem splitters, sample libraries, and voice processors."
+  },
+  video: {
+    id: "video",
+    label: "Video & Motion",
+    icon: "🎬",
+    color: "#EF252C",
+    description: "Cinematic editors, auto-captions, screen recorders, motion graphics, and vertical clip repurposers."
+  },
+  design: {
+    id: "design",
+    label: "Design & Graphics",
+    icon: "🎨",
+    color: "#8B38DC",
+    description: "Graphic design, vector illustration, photo studios, 3D asset generators, and stock media."
   },
   business: {
     id: "business",
     label: "Creator Business",
     icon: "💼",
     color: "#258DFF",
-    description: "Monetization platforms, newsletter distribution, analytics, marketing automation, and social scheduling."
+    description: "Monetization platforms, newsletter engines, SEO analytics, marketing automation, and social managers."
   },
   tools: {
     id: "tools",
-    label: "Creator Utilities",
+    label: "Utilities & Bio",
     icon: "⚡",
     color: "#8B38DC",
-    description: "Productivity workspaces, link-in-bio hubs, asset organizers, and automated desktop utilities."
+    description: "Link-in-bio hubs, desktop automation, project organizers, and creator workflow shortcuts."
   }
 };
 
+export const TRENDING_TASKS = [
+  { label: "🎬 Text to Video", query: "Text-to-Video" },
+  { label: "🎙️ Voice Cloning", query: "Voice" },
+  { label: "🎵 AI Music & Stems", query: "Music" },
+  { label: "🖼️ Image & Upscale", query: "Image" },
+  { label: "⚡ Coding Agents", query: "Code" },
+  { label: "✍️ Writing & SEO", query: "Writing" },
+  { label: "✂️ Video Editing", query: "Video Editing" },
+  { label: "🆓 100% Free Tools", pricing: "free" },
+  { label: "🧰 Open Source", pricing: "open-source" }
+];
+
 const CATEGORY_ALIASES = {
+  "ai": "ai",
+  "artificial-intelligence": "ai",
+  "artificial intelligence": "ai",
+  "generative-ai": "ai",
+
   "music-production": "music",
   "music production": "music",
   "audio": "music",
@@ -71,10 +88,6 @@ const CATEGORY_ALIASES = {
   "graphic-design": "design",
   "graphic design": "design",
   "design": "design",
-
-  "artificial-intelligence": "ai",
-  "artificial intelligence": "ai",
-  "ai": "ai",
 
   "creator-business": "business",
   "creator business": "business",
@@ -174,6 +187,10 @@ export function normalizeResource(resource, index = 0) {
     ? resource.tags.filter(Boolean).map(t => String(t).trim())
     : [];
 
+  const alternatives = Array.isArray(resource.alternatives)
+    ? resource.alternatives.filter(Boolean).map(a => String(a).trim())
+    : [];
+
   return {
     ...resource,
     id,
@@ -184,6 +201,8 @@ export function normalizeResource(resource, index = 0) {
       `${name} is a creative workflow tool for ${subcategory.toLowerCase()}.`,
     category,
     subcategory,
+    primaryTask: resource.primaryTask || "🧰 Creator Tool",
+    alternatives,
     tags,
     pricing: normalizePricing(resource.pricing),
     platforms: normalizePlatforms(resource.platforms),
@@ -271,7 +290,7 @@ export function setViewMode(mode) {
 }
 
 /* --------------------------------------------------
-   FILTERING, SEARCH & SORTING
+   SMART SEARCH, FILTERING & SORTING
 -------------------------------------------------- */
 
 export function getCategories(resources) {
@@ -289,26 +308,45 @@ export function getSubcategories(resources, category = "all") {
   return Array.from(subcats).sort((a, b) => a.localeCompare(b));
 }
 
+/**
+ * Smart Search Engine:
+ * - Understands natural queries like "text to video", "voice clone", "photoshop alternative"
+ * - Matches primaryTask, alternatives, tags, names, descriptions, categories
+ */
 export function searchResources(resources, query = "") {
   const q = normalize(query);
   if (!q) return resources;
 
+  // Clean "alternative to" queries: e.g. "midjourney alternative" -> search for midjourney in alternatives or related
+  const isAlternativeSearch = q.includes("alternative");
+  const targetSubject = q.replace(/alternative\s*(to)?/g, "").trim();
+
   const terms = q.split(/\s+/).filter(Boolean);
 
   return resources.filter(item => {
-    const textBlob = [
+    // If user is searching "X alternative", check if this tool lists X in its alternatives or same task
+    if (isAlternativeSearch && targetSubject) {
+      if ((item.alternatives || []).some(alt => alt.toLowerCase().includes(targetSubject))) {
+        return true;
+      }
+    }
+
+    const searchableBlob = [
       item.name,
+      item.primaryTask,
       item.description,
       item.category,
       item.subcategory,
       item.pricing?.type,
+      item.openSource ? "open-source open source foss" : "",
       ...(item.tags || []),
-      ...(item.platforms || [])
+      ...(item.platforms || []),
+      ...(item.alternatives || [])
     ]
       .join(" ")
       .toLowerCase();
 
-    return terms.every(term => textBlob.includes(term));
+    return terms.every(term => searchableBlob.includes(term));
   });
 }
 
@@ -406,6 +444,7 @@ export function getStats(resources) {
   const favorites = getFavorites();
   return {
     total: resources.length,
+    aiCount: resources.filter(r => r.category === "ai").length,
     free: resources.filter(r => r.pricing?.type === "free").length,
     freemium: resources.filter(r => r.pricing?.type === "freemium").length,
     paid: resources.filter(r => ["paid", "subscription"].includes(r.pricing?.type)).length,
@@ -413,4 +452,45 @@ export function getStats(resources) {
     verified: resources.filter(r => r.verified).length,
     favorites: favorites.length
   };
+}
+
+export function getRelatedTools(resources, currentTool, limit = 4) {
+  if (!currentTool) return [];
+  const related = [];
+  const seen = new Set([currentTool.id]);
+
+  // 1. Direct alternative name matches
+  if (Array.isArray(currentTool.alternatives)) {
+    for (const alt of currentTool.alternatives) {
+      const match = resources.find(r => !seen.has(r.id) && r.name.toLowerCase() === alt.toLowerCase());
+      if (match) {
+        related.push(match);
+        seen.add(match.id);
+      }
+    }
+  }
+
+  // 2. Same primaryTask
+  if (related.length < limit && currentTool.primaryTask) {
+    for (const r of resources) {
+      if (!seen.has(r.id) && r.primaryTask === currentTool.primaryTask) {
+        related.push(r);
+        seen.add(r.id);
+        if (related.length >= limit) break;
+      }
+    }
+  }
+
+  // 3. Same subcategory or category
+  if (related.length < limit) {
+    for (const r of resources) {
+      if (!seen.has(r.id) && (r.subcategory === currentTool.subcategory || r.category === currentTool.category)) {
+        related.push(r);
+        seen.add(r.id);
+        if (related.length >= limit) break;
+      }
+    }
+  }
+
+  return related.slice(0, limit);
 }

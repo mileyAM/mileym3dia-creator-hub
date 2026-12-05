@@ -97,6 +97,15 @@
     },
     "lastVerified": {
       "type": ["string", "null"]
+    },
+    "primaryTask": {
+      "type": "string"
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     }
   }
 }
