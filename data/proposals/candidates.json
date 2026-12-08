@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-01T03:20:20.625700+00:00",
+  "generatedAt": "2026-12-08T02:41:06.022560+00:00",
   "status": "needs-review",
-  "count": 0,
-  "candidates": []
+  "count": 2,
+  "candidates": [
+    {
+      "name": "Show HN: Mouthfle \u2013 Guess the spelling of AI-pronounced nonsense words",
+      "description": "I've been enjoying recordings of generated voice and video losing the thread on prompts like \"say 100 a's\" [1], so I built a little daily game where you have to guess how to spell a randomized string voiced by TTS. The model backing it is Ming 3 [2], which I prompted to be completely confident about its pronunciation (ie, avoid spelling letters). Of the sample runs, the voice saying \"Ftyegatwy\" sounded best, so I cloned it for consistency in the rest. The words aren't fully random. They roughly alternate between consonants and vowels, again to avoid the TTS falling back to just reading letters",
+      "website": "https://mouthfle.hahamoment.dev/",
+      "category": "music",
+      "relevanceScore": 4,
+      "source": "Hacker News (Show HN)"
+    },
+    {
+      "name": "Show HN: Frostbyte \u2013 A lightweight Linear alternative for you and Claude Code",
+      "description": "Hi HN! I'm Thomas. I've been trying to plan and build my own apps since I was 13 (22 now). I've tried Trello, Notion, Linear, and a few other tools, but none of them really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem. Most of my code now gets written by Claude or Codex. At first, I kept my plan and vision in local markdown files stored in the repo. This worked for a while but got confusing for me fast. Nobody else could see it, I couldn't easily relate my plan to any product feedback, and I needed something mor",
+      "website": "https://getfrostbyte.dev/?via=hn",
+      "category": "music",
+      "relevanceScore": 2,
+      "source": "Hacker News (Show HN)"
+    }
+  ]
 }
