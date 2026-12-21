@@ -1,15 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:24:01.841741+00:00",
+  "generatedAt": "2026-12-21T21:21:03.738970+00:00",
   "status": "needs-review",
-  "count": 1,
-  "candidates": [
-    {
-      "name": "Voyager",
-      "description": "The AI studio for video, animation, music and 3D Discussion | Link",
-      "website": "https://www.producthunt.com/products/voyager-8",
-      "category": "video",
-      "relevanceScore": 4,
-      "source": "Product Hunt"
-    }
-  ]
+  "count": 0,
+  "candidates": []
 }
