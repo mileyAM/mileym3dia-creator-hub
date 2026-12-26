@@ -1,0 +1,166 @@
+{
+  "updatedAt": "2026-12-26T19:45:44.200265+00:00",
+  "count": 16,
+  "queue": [
+    {
+      "name": "SKULLPULSE turns your cover art into a music video in your DAW ($29 for BPB readers)",
+      "description": "Soundroll has released SKULLPULSE, a music visualizer plugin and standalone app for macOS and Windows. You might remember Soundroll\u2019s free Fuzz plugin from last month. This time around, though, we\u2019re covering their plugin that leaves your audio untouched. Say you already have the artwork for your next single and want to use it for a [...] View post: SKULLPULSE turns your cover art into a music video in your DAW ($29 for BPB readers)",
+      "website": "https://bedroomproducersblog.com/2026/12/23/skullpulse-bpb-deal/",
+      "category": "music",
+      "relevanceScore": 5,
+      "source": "Bedroom Producers Blog",
+      "queuedAt": "2026-12-26T19:45:42.371908+00:00",
+      "reason": "incomplete-or-dead-link"
+    },
+    {
+      "name": "Foc\u00e3o Plugins Releases Four Free Audio Effects For Mac & Windows",
+      "description": "Foc\u00e3o Plugins has released four free effects for macOS and Windows, including two equalizers, a lookahead true-peak limiter and an 8x-oversampled clipper for music production and mastering.\u2026 Read More Foc\u00e3o Plugins Releases Four Free Audio Effects For Mac & Windows",
+      "website": "https://www.synthtopia.com/content/2026/12/25/focao-plugins-releases-four-free-audio-effects-for-mac-windows/",
+      "category": "music",
+      "relevanceScore": 5,
+      "source": "Synthtopia",
+      "queuedAt": "2026-12-26T19:45:42.371971+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Is Generative AI for Video Ready for Prime Time Production?",
+      "description": "By now, everyone has heard of Generative AI (artificial intelligence) tools like MidJourney, Stable Diffusion, and ChatGPT and how they\u2019re impacting the world. But are they actually as disruptive as...",
+      "website": "https://blog.frame.io/2023/07/31/generative-ai-ready-for-video-production/",
+      "category": "ai",
+      "relevanceScore": 5,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-26T19:45:43.089862+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "premotio",
+      "description": "premotio turns finished design into polished motion without sending you into a video editor. Pick a preset, drop in your work and export a looping video.",
+      "website": "https://www.awwwards.com/sites/premotio",
+      "category": "video",
+      "relevanceScore": 5,
+      "source": "Awwwards Blog",
+      "queuedAt": "2026-12-26T19:45:43.089881+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Shrub, Xfer\u2019s FREE alternative to Serum, is back as a VST3 plugin",
+      "description": "If you missed out on Shrub last month, you can now download Xfer Records\u2019 free wavetable synth again and use it in your DAW. I\u2019m really glad to see this one back. When we first covered Shrub in November, not many BPB readers managed to get it in time. After I sent out the newsletter, [...] View post: Shrub, Xfer\u2019s FREE alternative to Serum, is back as a VST3 plugin",
+      "website": "https://bedroomproducersblog.com/2026/12/25/xfer-shrub-serum-free/",
+      "category": "music",
+      "relevanceScore": 4,
+      "source": "Bedroom Producers Blog",
+      "queuedAt": "2026-12-26T19:45:43.184130+00:00",
+      "reason": "incomplete-or-dead-link"
+    },
+    {
+      "name": "W.A. Production\u2019s FREE Christmas gift includes 5 sample packs and 2 plugins",
+      "description": "W.A. Production is giving away the Creative Producer Christmas Bundle through January 10, 2027. You get two effects plugins and five sample packs. Thanks to BPB reader Jay for the heads-up! W.A. Production always has some nice goodies for us around Black Friday and Christmas. I\u2019m happy they\u2019ve included sample packs this time because I\u2019ve been [...] View post: W.A. Production\u2019s FREE Christmas gift includes 5 sample packs and 2 plugins",
+      "website": "https://bedroomproducersblog.com/2026/12/23/wa-production-free-christmas-gift/",
+      "category": "music",
+      "relevanceScore": 4,
+      "source": "Bedroom Producers Blog",
+      "queuedAt": "2026-12-26T19:45:43.270120+00:00",
+      "reason": "incomplete-or-dead-link"
+    },
+    {
+      "name": "The best new music plugins this week, free and paid",
+      "description": "Software instruments, effects and mixing plugins \u2013 here\u2019s everything fresh in the plugin marketplace this week. The post The best new music plugins this week, free and paid appeared first on MusicTech .",
+      "website": "https://musictech.com/news/gear/new-plugins-this-week/",
+      "category": "music",
+      "relevanceScore": 4,
+      "source": "MusicTech",
+      "queuedAt": "2026-12-26T19:45:43.270165+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "XLR vs. Jack: Which Connector Is Right for You?",
+      "description": "Learn all about XLR and Jack cables, two of the most commonly used\u2014and completely vital\u2014pieces of gear in film, video, and audio production.",
+      "website": "https://www.premiumbeat.com/blog/xlr-vs-jack-cables/",
+      "category": "music",
+      "relevanceScore": 4,
+      "source": "PremiumBeat Blog",
+      "queuedAt": "2026-12-26T19:45:43.814811+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "The 5 Most Powerful AI Tools in DaVinci Resolve (and When to Use Them)",
+      "description": "It\u2019s clear that machine learning (ML) and artificial intelligence (AI) have found a natural home in post-production workflows. Software developers like Adobe, Blackmagic Design, and FilmLight have all been quick...",
+      "website": "https://blog.frame.io/2021/09/27/davinci-resolve-ai-tools/",
+      "category": "ai",
+      "relevanceScore": 4,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-26T19:45:43.814830+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Inside the Oscar-Winning Editing and Sound Design of \u201cSound of Metal\u201d",
+      "description": "When Sound of Metal premiered at the 2019 Toronto International Film Festival, the indie film about a rock drummer who loses his hearing immediately created a loud buzz among critics....",
+      "website": "https://blog.frame.io/2021/04/12/editing-sound-of-metal/",
+      "category": "video",
+      "relevanceScore": 4,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-26T19:45:43.814843+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "8 Fonts From Iconic Sci-Fi Films (and How to Choose Your Own)",
+      "description": "Title design is a dynamic and interesting subset of the graphic design world. Particularly when that world is Sci-Fi and the fonts need to match. The typeface, font, and formatting...",
+      "website": "https://blog.frame.io/2017/12/11/iconic-sci-fi-fonts-movies/",
+      "category": "design",
+      "relevanceScore": 4,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-26T19:45:43.814849+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "5 Broadcast Audio Specs Every Editor Must Understand",
+      "description": "How to read an audio spec sheet so that you can properly prepare your film and television sound mixes for theatrical or broadcast distribution.",
+      "website": "https://blog.frame.io/2017/08/09/audio-spec-sheet/",
+      "category": "music",
+      "relevanceScore": 4,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-26T19:45:43.814855+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Image GPT",
+      "description": "We find that, just as a large transformer model trained on language can generate coherent text, the same exact model trained on pixel sequences can generate coherent image completions and samples. By establishing a correlation between sample quality and image classification accuracy, we show that our best generative model also contains features competitive with top convolutional nets in the unsupervised setting.",
+      "website": "https://openai.com/index/image-gpt",
+      "category": "music",
+      "relevanceScore": 4,
+      "source": "OpenAI Blog",
+      "queuedAt": "2026-12-26T19:45:43.814861+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Loopmasters\u2019 FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60",
+      "description": "Early 90s Ambient Techno gives you 47 synth loops and 17 pad loops to chop, layer, mangle, or do whatever you like with. Loopmasters is giving away the \u00a329.95 sample pack until January 3, 2027, at 11:59 p.m. PST. Thank you, Brian, for sharing this one with the BPB community in our Deals & Freebies [...] View post: Loopmasters\u2019 FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60",
+      "website": "https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Bedroom Producers Blog",
+      "queuedAt": "2026-12-26T19:45:43.905200+00:00",
+      "reason": "incomplete-or-dead-link"
+    },
+    {
+      "name": "Audiofile Engineering SoundEdit 1.5 Adds AUv3 Plugin, Denoise & DAW Sync",
+      "description": "Audiofile Engineering SoundEdit 1.5 adds an AUv3 instrument and effect, letting users play, loop and edit samples directly on DAW tracks, alongside new denoising and time-display tools.\u2026 Read More Audiofile Engineering SoundEdit 1.5 Adds AUv3 Plugin, Denoise & DAW Sync",
+      "website": "https://www.synthtopia.com/content/2026/12/25/audiofile-engineering-soundedit-1-5-adds-auv3-plugin-denoise-daw-sync/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Synthtopia",
+      "queuedAt": "2026-12-26T19:45:43.905244+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Unique Audio Plugins that Sound Like Nothing Else",
+      "description": "Some plugins have been created to do things hardware simply can't. Here is a range of unique audio plugins with special processing characteristics. The post Unique Audio Plugins that Sound Like Nothing Else appeared first on gearnews.com .",
+      "website": "https://www.gearnews.com/unique-audio-plugins-studio/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Gearnews",
+      "queuedAt": "2026-12-26T19:45:43.905253+00:00",
+      "reason": "review-source"
+    }
+  ]
+}

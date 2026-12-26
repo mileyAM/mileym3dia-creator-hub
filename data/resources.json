@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "name": "MILEYM3DIA Creator Hub",
-  "updatedAt": "2026-11-18T08:34:05.745336+00:00",
-  "count": 333,
+  "updatedAt": "2026-12-26T19:45:44.198661+00:00",
+  "count": 342,
   "resources": [
     {
       "id": "capcut",
@@ -8829,6 +8829,258 @@
       "verified": true,
       "source": "curated-premier",
       "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "after-effects-has-an-assistant-and-it-likes-cleaning-up-after-other-people",
+      "name": "After Effects Has an Assistant, and It Likes Cleaning Up After Other People",
+      "slug": "after-effects-has-an-assistant-and-it-likes-cleaning-up-after-other-people",
+      "description": "Somewhere on your drive is an After Effects project you're hoping nobody asks you to open. Maybe it's a title sequence a motion designer built two cuts ago. Maybe it's a comp named something like final_v7_REAL. You live in Premiere, you know your timeline cold, and the moment a handoff arrives as an After Effects file, your shoulders tense up. The After Effects AI Assistant is built for that moment. It's a panel where you tell it what you need in plain language, and it does the fiddly work inside your project. Here's what that looks like on the kind of file film editors often get handed. Start",
+      "category": "video",
+      "subcategory": "General",
+      "tags": [
+        "discovered",
+        "auto"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "price": null,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://nofilmschool.com/after-effects-has-an-assistant-and-it-likes-cleaning-up-after-other-people",
+      "download": "",
+      "openSource": false,
+      "featured": false,
+      "verified": false,
+      "source": "No Film School",
+      "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "krotos-studio-adds-more-sound-design-controls-and-customizations-with-latest-update",
+      "name": "Krotos Studio Adds More Sound Design Controls and Customizations With Latest Update",
+      "slug": "krotos-studio-adds-more-sound-design-controls-and-customizations-with-latest-update",
+      "description": "For sound designers and editors looking for more customization and creative control in their audio edits, Krotos has released an update for Krotos Studio that adds a range of new features. The latest 3.2.3 version of Krotos Studio aims to give editors more creative control by letting them customize existing presets and build their own by replacing individual sound layers. The update also expands the sound library with a new collection of 19 performance Foley presets that cover everyday objects, movements, and interactions. Here\u2019s a full breakdown of everything new with Krotos Studio 3.2.3 Krot",
+      "category": "music",
+      "subcategory": "General",
+      "tags": [
+        "discovered",
+        "auto"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "price": null,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://nofilmschool.com/krotos-studio-update-3-2-3",
+      "download": "",
+      "openSource": false,
+      "featured": false,
+      "verified": false,
+      "source": "No Film School",
+      "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "this-oscar-winner-is-scared-of-the-first-screenplay-line-too",
+      "name": "This Oscar-Winner Is Scared of the First Screenplay Line, Too",
+      "slug": "this-oscar-winner-is-scared-of-the-first-screenplay-line-too",
+      "description": "Sitting down in front of a blank page is inherently daunting. Where do you start? What is your first image or line of dialogue? Will it hook your reader? Sometimes it's helpful to just skip the opening scene and jump into your action if you're stuck, but either way, know you're not alone. Alfonso Cuar\u00f3n, who has won multiple Academy Awards, also dreads this part. Cuar\u00f3n wrote and directed Roma and co-wrote and directed Children of Men and Gravity . He spoke with BAFTA Guru about his process. Much of his process comes down to protecting the movie in his head. Let's look at how he starts, what h",
+      "category": "video",
+      "subcategory": "General",
+      "tags": [
+        "discovered",
+        "auto"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "price": null,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://nofilmschool.com/alfonso-cuaron-screenwriting-tips",
+      "download": "",
+      "openSource": false,
+      "featured": false,
+      "verified": false,
+      "source": "No Film School",
+      "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "ebenezer-creating-a-new-take-on-a-classic-tale",
+      "name": "'Ebenezer': Creating A New Take On A Classic Tale",
+      "slug": "ebenezer-creating-a-new-take-on-a-classic-tale",
+      "description": "It has been said that A Christmas Carol is the most frequently adapted piece of literature ever. By some estimates, there have been more than 270 versions of Charles Dickens's story. So how do you approach a story that has been told so many times before? How do you make something feel fresh when the audience already knows the characters, the journey, and, perhaps most importantly, the ending? Any adaptation faces these challenges to an extent, but when you're working with a story so deeply embedded in our collective consciousness, the familiar challenges of filmmaking become a bit more complex",
+      "category": "music",
+      "subcategory": "General",
+      "tags": [
+        "discovered",
+        "auto"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "price": null,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://nofilmschool.com/ebenezer-creating-a-new-take-on-a-classic-tale",
+      "download": "",
+      "openSource": false,
+      "featured": false,
+      "verified": false,
+      "source": "No Film School",
+      "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "adobe-s-camera-raw-gets-a-nice-boost-with-new-analog-film-and-lighting-masks-features",
+      "name": "Adobe\u2019s Camera Raw Gets a Nice Boost With New Analog Film and Lighting Masks Features",
+      "slug": "adobe-s-camera-raw-gets-a-nice-boost-with-new-analog-film-and-lighting-masks-features",
+      "description": "While not a tool for filmmakers and videographers like it is for photographers, Adobe\u2019s Camera Raw is a go-to tool for hybrid shooters looking to import and enhance their raw images. It\u2019s been around since Adobe\u2019s earliest days, so it\u2019s cool to see it getting a pretty significant boost. Several other Adobe apps, like Photoshop, After Effects, and Bridge, also support Camera Raw, so these updates should boost workflows in those apps, too. Let\u2019s take a look at what\u2019s new in this 19.1 update, which is set to help shooters bring film negatives to life with Analog Film and access other fun new feat",
+      "category": "video",
+      "subcategory": "General",
+      "tags": [
+        "discovered",
+        "auto"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "price": null,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://nofilmschool.com/adobe-camera-raw-update-19-1",
+      "download": "",
+      "openSource": false,
+      "featured": false,
+      "verified": false,
+      "source": "No Film School",
+      "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "from-capture-to-final-cut-a-smarter-post-production-workflow-with-lumix",
+      "name": "From Capture to Final Cut: A Smarter Post-Production Workflow with LUMIX",
+      "slug": "from-capture-to-final-cut-a-smarter-post-production-workflow-with-lumix",
+      "description": "Are you an indie filmmaker, or perhaps a professional videographer working with your own tight-knit production crew, looking for the ideal camera to streamline your production workflow? Well, you\u2019re in luck, as we know that there\u2019s the perfect camera out there for you. What the perfect camera is will ultimately depend on your specific filmmaking workflows and needs. Still, some of the top options currently available in the LUMIX line of professional mirrorless cameras likely meet those needs. Let\u2019s look at how top LUMIX camera options like the LUMIX SHX1 , LUMIX S1II, and LUMIX GH7 can uniquel",
+      "category": "music",
+      "subcategory": "General",
+      "tags": [
+        "discovered",
+        "auto"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "price": null,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://nofilmschool.com/lumix-production-workflow",
+      "download": "",
+      "openSource": false,
+      "featured": false,
+      "verified": false,
+      "source": "No Film School",
+      "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "who-has-directed-the-most-christmas-classics",
+      "name": "Who Has Directed the Most Christmas Classics?",
+      "slug": "who-has-directed-the-most-christmas-classics",
+      "description": "While there are quite a few classic Christmas movies that make for perfect holiday season rewatches, the directors of those movies often never make another Christmas classic. Perhaps this is due to a fear of being typecast, or maybe they only ever had one holiday movie in them. Who's to say? Regardless, this is a noticeable phenomenon. After making his name as a director with Elf , Jon Favreau went on to helm tiny underground movies like Iron Man and 2019's The Lion King . Frank Capra's It's a Wonderful Life was a flop at the time and failed to result in more Capra Christmastime merriment. And",
+      "category": "video",
+      "subcategory": "General",
+      "tags": [
+        "discovered",
+        "auto"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "price": null,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://nofilmschool.com/directors-most-christmas-movies",
+      "download": "",
+      "openSource": false,
+      "featured": false,
+      "verified": false,
+      "source": "No Film School",
+      "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "r-de-brings-a-new-switching-workflow-and-usb-c-4k-iso-recording-to-r-decaster-video",
+      "name": "R\u00d8DE Brings a New Switching Workflow and USB-C 4K ISO Recording to R\u00d8DECASTER VIDEO",
+      "slug": "r-de-brings-a-new-switching-workflow-and-usb-c-4k-iso-recording-to-r-decaster-video",
+      "description": "Looking for more options for managing your video feeds while still keeping the flexibility to rebuild your finished edits in your favorite NLEs like DaVinci Resolve and Adobe Premiere? More options are on the way, as R\u00d8DE has announced a new firmware update that will bring boosted features for its R\u00d8DECaster Video devices. Let\u2019s look at what\u2019s new in this R\u00d8DECaster Video firmware update and what it adds, including switching, USB-C 4K ISO recording, and other features. R\u00d8DECaster Video Firmware Update Available as a free upgrade for the company\u2019s R\u00d8DECaster Video, R\u00d8DECaster Video S, and R\u00d8DEC",
+      "category": "music",
+      "subcategory": "General",
+      "tags": [
+        "discovered",
+        "auto"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "price": null,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://nofilmschool.com/rodecaster-video-firmware-update",
+      "download": "",
+      "openSource": false,
+      "featured": false,
+      "verified": false,
+      "source": "No Film School",
+      "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "dyk-the-same-director-made-black-christmas-and-a-christmas-story",
+      "name": "DYK? The Same Director Made 'Black Christmas' and 'A Christmas Story'",
+      "slug": "dyk-the-same-director-made-black-christmas-and-a-christmas-story",
+      "description": "One movie is about a young person tormented during the holiday season. The other is Black Christmas . A Christmas Story , which for many is a classic and frequent rewatch this time of year, follows young Ralphie, a boy who will do almost anything for a Red Ryder BB gun. Black Christmas is a horror film set in a sorority house, where the girls are tormented and hunted by an unseen killer named Billy. Director Bob Clark helmed both, and also appeared in both. His voice is un one of the killer's phone calls in Black Christmas , and he plays Swede, the neighbor admiring the leg lamp, in A Christma",
+      "category": "video",
+      "subcategory": "General",
+      "tags": [
+        "discovered",
+        "auto"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "price": null,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://nofilmschool.com/bob-clark-christmas-movies-horror-comedy",
+      "download": "",
+      "openSource": false,
+      "featured": false,
+      "verified": false,
+      "source": "No Film School",
+      "lastVerified": "2026-12-26"
     }
   ]
 }
