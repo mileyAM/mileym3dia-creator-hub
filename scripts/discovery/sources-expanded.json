@@ -1,0 +1,412 @@
+{
+  "sources": [
+    {
+      "name": "Hacker News (Show HN)",
+      "url": "https://hnrss.org/show",
+      "type": "rss",
+      "category": "creator-tools",
+      "trust": "review",
+      "verified": true,
+      "notes": "Existing source. Broad; keyword score gates it."
+    },
+    {
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com/feed",
+      "type": "rss",
+      "category": "creator-tools",
+      "trust": "review",
+      "verified": true,
+      "notes": "Existing source. Daily launches, mixed relevance."
+    },
+    {
+      "name": "Product Hunt - AI",
+      "url": "https://www.producthunt.com/feed?category=artificial-intelligence",
+      "type": "rss",
+      "category": "ai",
+      "trust": "review",
+      "verified": false,
+      "notes": "Category feed pattern; verify category slug on first run."
+    },
+    {
+      "name": "BetaList",
+      "url": "https://betalist.com/feed",
+      "type": "rss",
+      "category": "creator-tools",
+      "trust": "review",
+      "verified": false,
+      "notes": "Startup launches. Feed path unverified - check betalist.com for RSS link."
+    },
+    {
+      "name": "Uneed",
+      "url": "https://www.uneed.best/feed",
+      "type": "rss",
+      "category": "creator-tools",
+      "trust": "review",
+      "verified": false,
+      "notes": "Tool launches. Feed unverified."
+    },
+    {
+      "name": "Indie Hackers",
+      "url": "https://www.indiehackers.com/feed.xml",
+      "type": "rss",
+      "category": "creator-business",
+      "trust": "review",
+      "verified": false,
+      "notes": "Feed path unverified."
+    },
+    {
+      "name": "GitHub API - audio plugins",
+      "url": "https://api.github.com/search/repositories?q=topic:audio-plugin+stars:>50&sort=updated&order=desc",
+      "type": "api",
+      "category": "music",
+      "trust": "auto",
+      "verified": true,
+      "notes": "Public API, no key (rate-limited; use GITHUB_TOKEN in Actions). JSON - needs api parser."
+    },
+    {
+      "name": "GitHub API - video editing",
+      "url": "https://api.github.com/search/repositories?q=topic:video-editor+stars:>50&sort=updated&order=desc",
+      "type": "api",
+      "category": "video",
+      "trust": "auto",
+      "verified": true,
+      "notes": "JSON - needs api parser."
+    },
+    {
+      "name": "GitHub API - design tools",
+      "url": "https://api.github.com/search/repositories?q=topic:design-tools+stars:>50&sort=updated&order=desc",
+      "type": "api",
+      "category": "design",
+      "trust": "auto",
+      "verified": true,
+      "notes": "JSON - needs api parser."
+    },
+    {
+      "name": "GitHub API - AI tools",
+      "url": "https://api.github.com/search/repositories?q=topic:ai-tools+stars:>100&sort=updated&order=desc",
+      "type": "api",
+      "category": "ai",
+      "trust": "review",
+      "verified": true,
+      "notes": "High volume/noise; review-only."
+    },
+    {
+      "name": "GitHub API - music production",
+      "url": "https://api.github.com/search/repositories?q=topic:music-production+stars:>50&sort=updated&order=desc",
+      "type": "api",
+      "category": "music",
+      "trust": "auto",
+      "verified": true,
+      "notes": "JSON - needs api parser."
+    },
+    {
+      "name": "Hugging Face - models (audio)",
+      "url": "https://huggingface.co/api/models?pipeline_tag=audio-to-audio&sort=lastModified&direction=-1&limit=50",
+      "type": "api",
+      "category": "ai",
+      "trust": "review",
+      "verified": true,
+      "notes": "Public API JSON."
+    },
+    {
+      "name": "Hugging Face - spaces (trending)",
+      "url": "https://huggingface.co/api/spaces?sort=likes&direction=-1&limit=50",
+      "type": "api",
+      "category": "ai",
+      "trust": "review",
+      "verified": true,
+      "notes": "Public API JSON."
+    },
+    {
+      "name": "Bedroom Producers Blog",
+      "url": "https://bedroomproducersblog.com/feed/",
+      "type": "rss",
+      "category": "music",
+      "trust": "auto",
+      "verified": true,
+      "notes": "WordPress feed. Free plugins/samples - high value, curated."
+    },
+    {
+      "name": "KVR Audio News",
+      "url": "https://www.kvraudio.com/news/feed",
+      "type": "rss",
+      "category": "music",
+      "trust": "review",
+      "verified": false,
+      "notes": "Plugin news. Feed path unverified."
+    },
+    {
+      "name": "Ask.Audio",
+      "url": "https://ask.audio/feed",
+      "type": "rss",
+      "category": "music",
+      "trust": "review",
+      "verified": false,
+      "notes": "Feed unverified."
+    },
+    {
+      "name": "CDM (Create Digital Music)",
+      "url": "https://cdm.link/feed/",
+      "type": "rss",
+      "category": "music",
+      "trust": "auto",
+      "verified": true,
+      "notes": "WordPress-style feed; verify on first run."
+    },
+    {
+      "name": "Synthtopia",
+      "url": "https://www.synthtopia.com/feed/",
+      "type": "rss",
+      "category": "music",
+      "trust": "review",
+      "verified": true,
+      "notes": "WordPress feed."
+    },
+    {
+      "name": "Gearnews",
+      "url": "https://www.gearnews.com/feed/",
+      "type": "rss",
+      "category": "music",
+      "trust": "review",
+      "verified": true,
+      "notes": "WordPress feed, high volume."
+    },
+    {
+      "name": "MusicTech",
+      "url": "https://musictech.com/feed/",
+      "type": "rss",
+      "category": "music",
+      "trust": "review",
+      "verified": true,
+      "notes": "WordPress feed."
+    },
+    {
+      "name": "No Film School",
+      "url": "https://nofilmschool.com/feed",
+      "type": "rss",
+      "category": "video",
+      "trust": "auto",
+      "verified": true,
+      "notes": "Filmmaking tools/techniques."
+    },
+    {
+      "name": "PremiumBeat Blog",
+      "url": "https://www.premiumbeat.com/blog/feed/",
+      "type": "rss",
+      "category": "video",
+      "trust": "review",
+      "verified": false,
+      "notes": "Feed unverified."
+    },
+    {
+      "name": "Frame.io Blog",
+      "url": "https://blog.frame.io/feed/",
+      "type": "rss",
+      "category": "video",
+      "trust": "review",
+      "verified": false,
+      "notes": "Feed unverified."
+    },
+    {
+      "name": "Creative Bloq",
+      "url": "https://www.creativebloq.com/feed",
+      "type": "rss",
+      "category": "design",
+      "trust": "review",
+      "verified": false,
+      "notes": "Feed unverified."
+    },
+    {
+      "name": "Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/feed/",
+      "type": "rss",
+      "category": "design",
+      "trust": "auto",
+      "verified": true,
+      "notes": "Well-known feed."
+    },
+    {
+      "name": "CSS-Tricks",
+      "url": "https://css-tricks.com/feed/",
+      "type": "rss",
+      "category": "design",
+      "trust": "auto",
+      "verified": true,
+      "notes": "WordPress feed."
+    },
+    {
+      "name": "Awwwards Blog",
+      "url": "https://www.awwwards.com/feed/",
+      "type": "rss",
+      "category": "design",
+      "trust": "review",
+      "verified": false,
+      "notes": "Feed unverified."
+    },
+    {
+      "name": "Figma Blog",
+      "url": "https://www.figma.com/blog/feed/",
+      "type": "rss",
+      "category": "design",
+      "trust": "review",
+      "verified": false,
+      "notes": "Feed unverified."
+    },
+    {
+      "name": "OpenAI Blog",
+      "url": "https://openai.com/blog/rss.xml",
+      "type": "rss",
+      "category": "ai",
+      "trust": "review",
+      "verified": true,
+      "notes": "Official RSS."
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "type": "rss",
+      "category": "ai",
+      "trust": "review",
+      "verified": false,
+      "notes": "Pattern plausible; verify."
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "type": "rss",
+      "category": "ai",
+      "trust": "auto",
+      "verified": true,
+      "notes": "Official feed."
+    },
+    {
+      "name": "Ben's Bites",
+      "url": "https://www.bensbites.com/feed",
+      "type": "rss",
+      "category": "ai",
+      "trust": "review",
+      "verified": false,
+      "notes": "AI tools newsletter; feed unverified."
+    },
+    {
+      "name": "There's An AI For That - blog",
+      "url": "https://theresanaiforthat.com/feed/",
+      "type": "rss",
+      "category": "ai",
+      "trust": "review",
+      "verified": false,
+      "notes": "Feed unverified; do NOT scrape their directory pages."
+    },
+    {
+      "name": "Later Blog",
+      "url": "https://later.com/blog/feed/",
+      "type": "rss",
+      "category": "creator-business",
+      "trust": "review",
+      "verified": false,
+      "notes": "Social tools; feed unverified."
+    },
+    {
+      "name": "Buffer Resources",
+      "url": "https://buffer.com/resources/feed/",
+      "type": "rss",
+      "category": "creator-business",
+      "trust": "review",
+      "verified": false,
+      "notes": "Feed unverified."
+    },
+    {
+      "name": "ConvertKit Blog",
+      "url": "https://convertkit.com/blog/feed",
+      "type": "rss",
+      "category": "creator-business",
+      "trust": "review",
+      "verified": false,
+      "notes": "Feed unverified."
+    },
+    {
+      "name": "Reddit r/WeAreTheMusicMakers",
+      "url": "https://www.reddit.com/r/WeAreTheMusicMakers/.rss",
+      "type": "rss",
+      "category": "music",
+      "trust": "review",
+      "verified": true,
+      "notes": "Standard Reddit RSS. Review-only: community posts."
+    },
+    {
+      "name": "Reddit r/audioengineering",
+      "url": "https://www.reddit.com/r/audioengineering/.rss",
+      "type": "rss",
+      "category": "music",
+      "trust": "review",
+      "verified": true,
+      "notes": "Standard Reddit RSS."
+    },
+    {
+      "name": "Reddit r/editors",
+      "url": "https://www.reddit.com/r/editors/.rss",
+      "type": "rss",
+      "category": "video",
+      "trust": "review",
+      "verified": true,
+      "notes": "Standard Reddit RSS."
+    },
+    {
+      "name": "Reddit r/Design",
+      "url": "https://www.reddit.com/r/Design/.rss",
+      "type": "rss",
+      "category": "design",
+      "trust": "review",
+      "verified": true,
+      "notes": "Standard Reddit RSS."
+    },
+    {
+      "name": "Reddit r/artificial",
+      "url": "https://www.reddit.com/r/artificial/.rss",
+      "type": "rss",
+      "category": "ai",
+      "trust": "review",
+      "verified": true,
+      "notes": "Standard Reddit RSS."
+    },
+    {
+      "name": "Reddit r/creators",
+      "url": "https://www.reddit.com/r/creators/.rss",
+      "type": "rss",
+      "category": "creator-business",
+      "trust": "review",
+      "verified": false,
+      "notes": "Subreddit name/feed unverified."
+    },
+    {
+      "name": "Reddit r/SideProject",
+      "url": "https://www.reddit.com/r/SideProject/.rss",
+      "type": "rss",
+      "category": "creator-tools",
+      "trust": "review",
+      "verified": true,
+      "notes": "Standard Reddit RSS; tool launches."
+    },
+    {
+      "name": "AlternativeTo - new apps",
+      "url": "https://alternativeto.net/feed/",
+      "type": "rss",
+      "category": "creator-tools",
+      "trust": "review",
+      "verified": false,
+      "notes": "Feed unverified; do not scrape directory."
+    },
+    {
+      "name": "AppSumo Blog",
+      "url": "https://appsumo.com/blog/feed/",
+      "type": "rss",
+      "category": "creator-business",
+      "trust": "review",
+      "verified": false,
+      "notes": "Feed unverified."
+    }
+  ],
+  "_meta": {
+    "schema": "Backward-compatible with scripts/discovery/sources.json: discover.py reads name/url and ignores extra keys. category = default category mapping (music|video|design|ai|creator-business|creator-tools, matching data/resources.json values). trust=auto means eligible for auto-promote when quality gates pass; review = always queue for Andrew. type=api sources return JSON and need the small api-parser patch described in README.md before they yield candidates; rss/atom work with current discover.py. verified=false means feed URL follows a standard pattern but was not live-checked; first workflow run logs failures per-source and skips them safely."
+  }
+}
