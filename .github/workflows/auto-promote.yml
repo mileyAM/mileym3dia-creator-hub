@@ -38,11 +38,12 @@ jobs:
         continue-on-error: true   # one dead feed must not stop the machine
 
       - name: Validate, dedupe, link-check, promote or queue
+        id: promote
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'PY'
-          import json, re, urllib.request, urllib.error
+          import json, os, re, urllib.request, urllib.error
           from pathlib import Path
           from datetime import datetime, timezone
 
@@ -153,6 +154,8 @@ jobs:
           summary = {"added": added, "queued": queued, "removedByBlocklist": removed,
                      "total": len(resources), "queueTotal": len(queue)}
           Path("/tmp/digest.json").write_text(json.dumps(summary))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+              fh.write("added_count=%d\nqueued_count=%d\ndigest_needed=%s\n" % (len(added), len(queued), "true" if len(added) + len(queued) > 0 else "false"))
           print(json.dumps(summary, indent=2))
           PY
 
@@ -178,7 +181,7 @@ jobs:
           fi
 
       - name: Weekly digest issue (Andrew's check-in / removal list)
-        if: github.event_name == 'schedule'
+        if: steps.promote.outputs.digest_needed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
