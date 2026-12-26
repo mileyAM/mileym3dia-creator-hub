@@ -2,9 +2,7 @@ name: MILEYM3DIA Free Resource Discovery
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 13 * * 1"
-
+  
 permissions:
   contents: write
 
