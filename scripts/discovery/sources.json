@@ -244,15 +244,6 @@
       "notes": "Feed unverified."
     },
     {
-      "name": "Figma Blog",
-      "url": "https://www.figma.com/blog/feed/",
-      "type": "rss",
-      "category": "design",
-      "trust": "review",
-      "verified": false,
-      "notes": "Feed unverified."
-    },
-    {
       "name": "OpenAI Blog",
       "url": "https://openai.com/blog/rss.xml",
       "type": "rss",
@@ -298,15 +289,6 @@
       "notes": "Feed unverified; do NOT scrape their directory pages."
     },
     {
-      "name": "Later Blog",
-      "url": "https://later.com/blog/feed/",
-      "type": "rss",
-      "category": "creator-business",
-      "trust": "review",
-      "verified": false,
-      "notes": "Social tools; feed unverified."
-    },
-    {
       "name": "Buffer Resources",
       "url": "https://buffer.com/resources/feed/",
       "type": "rss",
@@ -323,15 +305,6 @@
       "trust": "review",
       "verified": false,
       "notes": "Feed unverified."
-    },
-    {
-      "name": "Reddit r/WeAreTheMusicMakers",
-      "url": "https://www.reddit.com/r/WeAreTheMusicMakers/.rss",
-      "type": "rss",
-      "category": "music",
-      "trust": "review",
-      "verified": true,
-      "notes": "Standard Reddit RSS. Review-only: community posts."
     },
     {
       "name": "Reddit r/audioengineering",
@@ -395,15 +368,6 @@
       "trust": "review",
       "verified": false,
       "notes": "Feed unverified; do not scrape directory."
-    },
-    {
-      "name": "AppSumo Blog",
-      "url": "https://appsumo.com/blog/feed/",
-      "type": "rss",
-      "category": "creator-business",
-      "trust": "review",
-      "verified": false,
-      "notes": "Feed unverified."
     }
   ],
   "_meta": {
