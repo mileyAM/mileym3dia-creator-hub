@@ -1,0 +1,213 @@
+# MILEYM3DIA Creator Hub — Auto Discovery + Auto-Promote
+# Place at: .github/workflows/auto-promote.yml
+# Machine keeps moving: discover -> validate -> dedupe -> link-check ->
+# auto-promote high-confidence, queue the rest, digest issue for Andrew.
+# Removal: add name/domain to data/blocklist.json (see review-and-removal.md);
+# pipeline deletes blocked entries from resources.json and never re-adds them.
+
+name: Creator Hub Auto Discovery
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 13 * * 1"   # Monday 13:00 UTC
+    - cron: "0 13 * * 4"   # Thursday 13:00 UTC
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: creator-hub-auto
+  cancel-in-progress: false
+
+jobs:
+  discover-promote:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Discover candidates (all sources in sources.json)
+        run: python3 scripts/discovery/discover.py
+        continue-on-error: true   # one dead feed must not stop the machine
+
+      - name: Validate, dedupe, link-check, promote or queue
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request, urllib.error
+          from pathlib import Path
+          from datetime import datetime, timezone
+
+          def load(p, default):
+              p = Path(p)
+              return json.loads(p.read_text()) if p.exists() else default
+
+          db = load("data/resources.json", {"resources": []})
+          resources = db.get("resources", []) if isinstance(db, dict) else db
+          cand = load("data/proposals/candidates.json", {"candidates": []}).get("candidates", [])
+          queue_file = Path("data/proposals/review-queue.json")
+          queue = load(queue_file, {"queue": []}).get("queue", [])
+          block = load("data/blocklist.json", {"names": [], "domains": [], "urls": []})
+          sources = {s["name"]: s for s in load("scripts/discovery/sources.json", {"sources": []})["sources"]}
+
+          blocked_names = {n.lower() for n in block.get("names", [])}
+          blocked_domains = {d.lower().lstrip("www.") for d in block.get("domains", [])}
+          blocked_urls = {u.rstrip("/").lower() for u in block.get("urls", [])}
+
+          def domain(url):
+              m = re.match(r"https?://([^/]+)", url or "")
+              return (m.group(1).lower().lstrip("www.") if m else "")
+
+          def is_blocked(name, url):
+              return (name.lower() in blocked_names
+                      or domain(url) in blocked_domains
+                      or url.rstrip("/").lower() in blocked_urls)
+
+          # 1) Enforce blocklist on the live database (Andrew's removal lever)
+          before = len(resources)
+          resources = [r for r in resources if not is_blocked(r.get("name",""), r.get("website",""))]
+          removed = before - len(resources)
+
+          existing_urls = {r.get("website","").rstrip("/").lower() for r in resources}
+          existing_names = {r.get("name","").lower() for r in resources}
+          existing_ids = {r.get("id") for r in resources}
+          queued_urls = {q.get("website","").rstrip("/").lower() for q in queue}
+
+          def link_alive(url):
+              try:
+                  req = urllib.request.Request(url, method="HEAD",
+                      headers={"User-Agent": "MILEYM3DIA-Creator-Hub/1.0"})
+                  with urllib.request.urlopen(req, timeout=10) as r:
+                      return r.status < 400
+              except Exception:
+                  try:  # some servers reject HEAD; one GET retry
+                      req = urllib.request.Request(url,
+                          headers={"User-Agent": "MILEYM3DIA-Creator-Hub/1.0"})
+                      with urllib.request.urlopen(req, timeout=10) as r:
+                          return r.status < 400
+                  except Exception:
+                      return False
+
+          added, queued = [], []
+          for item in cand:
+              url = (item.get("website") or "").strip()
+              name = re.sub(r"^Show HN:\s*", "", (item.get("name") or "").strip())
+              base = re.split(r"\s+[-–—,]\s+", name)[0].strip() if name else ""
+              desc = (item.get("description") or "").strip()
+              if not url or not base:
+                  continue
+              key = url.rstrip("/").lower()
+              if key in existing_urls or base.lower() in existing_names:
+                  continue                      # dedupe
+              if is_blocked(base, url):
+                  continue                      # never re-add removed tools
+              src = sources.get(item.get("source"), {})
+              trusted = src.get("trust") == "auto"
+              complete = len(desc) >= 60 and item.get("relevanceScore", 0) >= 3
+              if trusted and complete and link_alive(url):
+                  slug = re.sub(r"[^a-z0-9]+", "-", base.lower()).strip("-")
+                  rid = slug if slug and slug not in existing_ids else f"discovered-{abs(hash(key))}"
+                  resources.append({
+                      "id": rid, "name": base, "slug": slug,
+                      "description": desc[:600],
+                      "category": item.get("category") or src.get("category", "creator-tools"),
+                      "subcategory": "General", "tags": ["discovered", "auto"],
+                      "pricing": {"type": "unknown", "price": None, "currency": "USD"},
+                      "platforms": ["web"], "formats": [], "website": url,
+                      "download": "", "openSource": "github.com" in url,
+                      "featured": False, "verified": False,
+                      "source": item.get("source", "discovery"),
+                      "lastVerified": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+                  })
+                  existing_urls.add(key); existing_names.add(base.lower()); existing_ids.add(rid)
+                  added.append(base)
+              elif key not in queued_urls:
+                  queue.append({**item, "queuedAt": datetime.now(timezone.utc).isoformat(),
+                                "reason": "review-source" if not trusted else "incomplete-or-dead-link"})
+                  queued_urls.add(key); queued.append(base)
+
+          if isinstance(db, dict):
+              db["resources"] = resources; db["count"] = len(resources)
+              db["updatedAt"] = datetime.now(timezone.utc).isoformat()
+              out = db
+          else:
+              out = resources
+          Path("data/resources.json").write_text(json.dumps(out, indent=2) + "\n")
+          queue_file.parent.mkdir(parents=True, exist_ok=True)
+          queue_file.write_text(json.dumps(
+              {"updatedAt": datetime.now(timezone.utc).isoformat(),
+               "count": len(queue), "queue": queue}, indent=2) + "\n")
+          # clear processed candidates
+          Path("data/proposals/candidates.json").write_text(json.dumps(
+              {"generatedAt": datetime.now(timezone.utc).isoformat(),
+               "status": "processed", "count": 0, "candidates": []}, indent=2) + "\n")
+
+          summary = {"added": added, "queued": queued, "removedByBlocklist": removed,
+                     "total": len(resources), "queueTotal": len(queue)}
+          Path("/tmp/digest.json").write_text(json.dumps(summary))
+          print(json.dumps(summary, indent=2))
+          PY
+
+      - name: Validate JSON
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          for p in Path("data").rglob("*.json"):
+              json.load(p.open()); print("Valid:", p)
+          PY
+
+      - name: Commit and push (deploy.yml publishes on push to main)
+        run: |
+          git config user.name "MILEYM3DIA Discovery"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/resources.json data/proposals/review-queue.json data/proposals/candidates.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Auto-discovery: promote high-confidence tools, queue rest"
+            git push
+          fi
+
+      - name: Weekly digest issue (Andrew's check-in / removal list)
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, datetime
+          s = json.load(open("/tmp/digest.json"))
+          today = datetime.date.today().isoformat()
+          def lst(xs): return "\n".join(f"- {x}" for x in xs) or "- (none)"
+          body = f"""## Creator Hub auto-discovery digest — {today}
+
+          **Auto-added to the live directory ({len(s['added'])}):**
+          {lst(s['added'])}
+
+          **Waiting in review queue ({len(s['queued'])} new, {s['queueTotal']} total):**
+          {lst(s['queued'])}
+
+          Removed by blocklist this run: {s['removedByBlocklist']}
+          Live total: {s['total']} tools
+
+          ### Don't like one?
+          Add its name or domain to `data/blocklist.json` and it is deleted
+          from the directory on the next run and never re-added.
+          See docs: review-and-removal.md. Close this issue when checked.
+          """
+          # Only file a digest when something actually happened.
+          if s["added"] or s["queued"] or s["removedByBlocklist"]:
+              subprocess.run(["gh", "issue", "create",
+                              "--title", f"Creator Hub digest {today}: {len(s['added'])} added, {len(s['queued'])} queued",
+                              "--body", body], check=True)
+          else:
+              print("Nothing new; no digest issue.")
+          PY
