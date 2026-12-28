@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T19:45:44.200265+00:00",
-  "count": 16,
+  "updatedAt": "2026-12-28T23:08:21.959807+00:00",
+  "count": 28,
   "queue": [
     {
       "name": "SKULLPULSE turns your cover art into a music video in your DAW ($29 for BPB readers)",
@@ -160,6 +160,126 @@
       "relevanceScore": 3,
       "source": "Gearnews",
       "queuedAt": "2026-12-26T19:45:43.905253+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "BLEASS Releases Free Spectral Gate Plugin For Mac, Windows & Linux",
+      "description": "BLEASS Spectral Gate is a free spectral-processing plugin for Mac, Windows and Linux, offering frequency-by-frequency gating, Mid/Side control, external sidechaining and creative sound-design tools too.\u2026 Read More BLEASS Releases Free Spectral Gate Plugin For Mac, Windows & Linux",
+      "website": "https://www.synthtopia.com/content/2026/12/26/bleass-releases-free-spectral-gate-plugin-for-mac-windows-linux/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Synthtopia",
+      "queuedAt": "2026-12-28T23:08:21.496966+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "2026 in Review: The Year Vibe-Coding Broke the Software Industry",
+      "description": "Looking back at the year 2026, Adam ponders the vibe-coding music production plugin onslaught and wonders what comes next. The post 2026 in Review: The Year Vibe-Coding Broke the Software Industry appeared first on gearnews.com .",
+      "website": "https://www.gearnews.com/2026-in-review-the-year-vibe-coding-synth/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Gearnews",
+      "queuedAt": "2026-12-28T23:08:21.496992+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "The Basics of Working with Sound in After Effects",
+      "description": "In this video tutorial, you\u2019ll learn the basics for working with audio and sound effects in After Effects. After Effects probably isn\u2019t your first choice when it \u2026",
+      "website": "https://www.premiumbeat.com/blog/sound-in-after-effects/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "PremiumBeat Blog",
+      "queuedAt": "2026-12-28T23:08:21.958318+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Made in Frame: A Full Slate at the 2023 Tribeca Festival!",
+      "description": "The Tribeca Festival is one of the world\u2019s most respected celebrations of storytelling in all its forms, including film, TV, music, audio storytelling, games, and immersive experiences. Founded by Robert...",
+      "website": "https://blog.frame.io/2023/06/05/made-in-frame-2023-tribeca-festival/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-28T23:08:21.958337+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "7 Simple, Yet Powerful, Video Editing Tricks for Every Editor",
+      "description": "I\u2019ve been a freelance film editor for just shy of two decades and I\u2019m still learning new tricks. In this article I\u2019ll share seven of my all-time favorites. As the...",
+      "website": "https://blog.frame.io/2022/10/03/7-simple-video-editing-tricks/",
+      "category": "video",
+      "relevanceScore": 3,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-28T23:08:21.958345+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "How to Train Your Director: The Keys to Editing Collaboration",
+      "description": "It\u2019s been said that there are two entry-level positions on a film set, production assistant and director. It can be even tougher when you\u2019re a seasoned editor sitting next to...",
+      "website": "https://blog.frame.io/2022/09/19/how-to-train-your-director-keys-to-editing-collaboration/",
+      "category": "video",
+      "relevanceScore": 3,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-28T23:08:21.958351+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Key Virtual Production Techniques That Editors Need to Know",
+      "description": "The term \u201cvirtual production\u201d covers a broad spectrum of workflows that includes everything from LED volume/in-camera VFX to motion capture and visualization. And virtual production differs from the traditional editing...",
+      "website": "https://blog.frame.io/2022/05/12/key-virtual-production-techniques-that-editors-need-to-know/",
+      "category": "video",
+      "relevanceScore": 3,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-28T23:08:21.958356+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "6 Adobe Audition Tools That Save Time and Energy in Premiere Pro",
+      "description": "As a video editor, I tend to stay within the relative safety of Premiere Pro when it comes to audio post, and I don\u2019t think I\u2019m alone in this. Premiere...",
+      "website": "https://blog.frame.io/2021/11/29/6-powerful-adobe-audition-tools/",
+      "category": "video",
+      "relevanceScore": 3,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-28T23:08:21.958362+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "It\u2019s All in the Mix: The Editor\u2019s Guide to Audio Mixing in Premiere Pro",
+      "description": "Film visuals are like restaurant food: the chef gets all the praise while the rest of the back-of-house toils away unseen. But just as the best meal will go uneaten...",
+      "website": "https://blog.frame.io/2021/08/16/premiere-pro-audio-mixing-basics/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-28T23:08:21.958374+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Art of the Cut: Tales From the Mixing Desk of Skywalker Sound",
+      "description": "Today we\u2019re speaking with Randy Thom, CAS. Randy is a bit of an unusual guest for Art of the Cut. He\u2019s not a film editor at all, but a multi-Oscar-winning...",
+      "website": "https://blog.frame.io/2021/07/14/art-of-the-cut-audio-design-skywalker-sound-randy-thom/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-28T23:08:21.958387+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Behind the Scenes, with iJustine: New Workflow. New Tools. New Normal.",
+      "description": "Youtube veteran iJustine shows off her brilliant new remote video editing workflow, and tells us why her team has embraced the new normal.",
+      "website": "https://blog.frame.io/2020/05/28/ijustine-quarantine-remote-workflow/",
+      "category": "video",
+      "relevanceScore": 3,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-28T23:08:21.958393+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "How the Editors of Amazon\u2019s Homecoming Helped Craft a Hitchcockian Thriller",
+      "description": "The co-editors of Amazon's original series \"Homecoming\" give us an inside look at the editing, music, sound, and collaboration behind the hit show.",
+      "website": "https://blog.frame.io/2019/07/08/homecoming-editors/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Frame.io Blog",
+      "queuedAt": "2026-12-28T23:08:21.958399+00:00",
       "reason": "review-source"
     }
   ]

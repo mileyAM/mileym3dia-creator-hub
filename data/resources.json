@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "name": "MILEYM3DIA Creator Hub",
-  "updatedAt": "2026-12-26T19:45:44.198661+00:00",
-  "count": 342,
+  "updatedAt": "2026-12-28T23:08:21.958406+00:00",
+  "count": 345,
   "resources": [
     {
       "id": "capcut",
@@ -9081,6 +9081,90 @@
       "verified": false,
       "source": "No Film School",
       "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "vegas-pro-gets-improved-gpu-exporting-faster-vst3-plug-in-scanning-and-other-updates",
+      "name": "Vegas Pro Gets Improved GPU Exporting, Faster VST3 Plug-In Scanning, and Other Updates",
+      "slug": "vegas-pro-gets-improved-gpu-exporting-faster-vst3-plug-in-scanning-and-other-updates",
+      "description": "Announced on the BorisFX forum, Vegas Pro's 2027.0.2 update is being pushed out before the year ends. While not a major redesign of any big tools or features, this update brings helpful improvements to areas that could use a boost. The update also includes simple fixes and perks for rendering, timeline editing, audio, effects, and text, along with other updates that improve GPU exporting and provide faster VST3 plug-in scanning. Here\u2019s everything you need to know about Vegas Pro 2027.0.2. Vegas Pro Update 2027.0.2 As mentioned above, this update was announced on the BorisFX forum and specifica",
+      "category": "music",
+      "subcategory": "General",
+      "tags": [
+        "discovered",
+        "auto"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "price": null,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://nofilmschool.com/vegas-pro-update-2027-0-2",
+      "download": "",
+      "openSource": false,
+      "featured": false,
+      "verified": false,
+      "source": "No Film School",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "10-christmas-horror-movies-to-watch-this-year",
+      "name": "10 Christmas Horror Movies To Watch This Year",
+      "slug": "10-christmas-horror-movies-to-watch-this-year",
+      "description": "Every year when the Christmas season rolls around, some traditions can\u2019t be left out, like the holiday horror classics you watch for a scarier mood. Some are on this list, along with underrated entries of ho-ho-horror-comedies, killer Santas, and European monsters. In the following, you will learn why you should not feed a certain batch of little critters after midnight and why you should leave the house immediately if you get phone calls from a man talking about \u201cAgnes.\u201d Forget Yuletide cheer; \u2018tis the season to celebrate Yuletide fear with these ten Christmas horror movies to watch this year",
+      "category": "business",
+      "subcategory": "General",
+      "tags": [
+        "discovered",
+        "auto"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "price": null,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://nofilmschool.com/10-christmas-horror-movies",
+      "download": "",
+      "openSource": false,
+      "featured": false,
+      "verified": false,
+      "source": "No Film School",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "it-s-a-wonderful-life-and-how-capra-makes-us-wait-for-the-premise",
+      "name": "'It's a Wonderful Life'... and How Capra Makes Us Wait for the Premise",
+      "slug": "it-s-a-wonderful-life-and-how-capra-makes-us-wait-for-the-premise",
+      "description": "It's one of the best films of all time, and popular especially around this time of year. And if you ask anyone to tell you what it's about, they probably say something like, \"A man wishes he was never born, and his guardian angel shows how his life has impacted others.\" But in reality, that person would be describing what is essentially the end of Frank Capra's holiday masterpiece. This finds George Bailey (Jimmy Stewart) contemplating ending it all near the third act, and his trip into an alternate reality taking place roughly 100 minutes into the film. So it turns out that Capra spent most o",
+      "category": "video",
+      "subcategory": "General",
+      "tags": [
+        "discovered",
+        "auto"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "price": null,
+        "currency": "USD"
+      },
+      "platforms": [
+        "web"
+      ],
+      "formats": [],
+      "website": "https://nofilmschool.com/frank-capra-wonderful-life-structure",
+      "download": "",
+      "openSource": false,
+      "featured": false,
+      "verified": false,
+      "source": "No Film School",
+      "lastVerified": "2026-12-28"
     }
   ]
 }
