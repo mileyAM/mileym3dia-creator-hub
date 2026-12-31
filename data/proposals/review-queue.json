@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T23:08:21.959807+00:00",
-  "count": 28,
+  "updatedAt": "2026-12-31T20:25:18.969161+00:00",
+  "count": 35,
   "queue": [
     {
       "name": "SKULLPULSE turns your cover art into a music video in your DAW ($29 for BPB readers)",
@@ -280,6 +280,76 @@
       "relevanceScore": 3,
       "source": "Frame.io Blog",
       "queuedAt": "2026-12-28T23:08:21.958399+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Show HN: New Year's Bingo \u2013 make a bingo board of your goals for the year",
+      "description": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the following year, an activity called \"New Year's Bingo\". She emphasized that we add fun goals to our boards, encouraging us to fill our upcoming year with things we would look forward to doing or accomplishing. I had no idea how much I would absolutely fall in love with my annual bingo board tradition. In 2025, I made my board on paper and tracked completions by literally highlighting a photo of the paper in the Apple Notes",
+      "website": "https://newyearsbingo.app/",
+      "category": "design",
+      "relevanceScore": 4,
+      "source": "Hacker News (Show HN)",
+      "queuedAt": "2026-12-31T20:25:17.075589+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "WeatherGen Turns Live Weather Into Generative Ambient Music",
+      "description": "WeatherGen is an iPhone app that turns live weather into generative ambient music, using temperature, wind, humidity and radar data to shape melodies, rhythms and sound design.\u2026 Read More WeatherGen Turns Live Weather Into Generative Ambient Music",
+      "website": "https://www.synthtopia.com/content/2026/12/30/weathergen-turns-live-weather-into-generative-ambient-music/",
+      "category": "music",
+      "relevanceScore": 4,
+      "source": "Synthtopia",
+      "queuedAt": "2026-12-31T20:25:17.253225+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "ClipStyles",
+      "description": "The video editor for Claude that makes finished reels Discussion | Link",
+      "website": "https://www.producthunt.com/products/clipstyles",
+      "category": "video",
+      "relevanceScore": 3,
+      "source": "Product Hunt",
+      "queuedAt": "2026-12-31T20:25:18.021841+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Plugin Alliance\u2019s five-minute survey gets you $25 off Battalion, Kirchhoff-EQ, and more",
+      "description": "A $25 Plugin Alliance voucher brings the price of Unfiltered Audio\u2019s Battalion drum machine or Three-Body Technology\u2019s Kirchhoff-EQ down to $24.99 before tax, according to BPB readers. Thanks to Christian H for sharing the tip in our Deals & Freebies thread! To get the voucher, fill out the five-minute survey linked below. Plugin Alliance asks [...] View post: Plugin Alliance\u2019s five-minute survey gets you $25 off Battalion, Kirchhoff-EQ, and more",
+      "website": "https://bedroomproducersblog.com/2026/12/30/plugin-alliance-five-minute-survey/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Bedroom Producers Blog",
+      "queuedAt": "2026-12-31T20:25:18.102161+00:00",
+      "reason": "incomplete-or-dead-link"
+    },
+    {
+      "name": "New Software Synth, Natal, Turns Zodiac Signs Into Generative Music",
+      "description": "Natal is a generative synthesizer for iPhone, iPad and Mac that turns Sun and Moon signs into music, with 144 free pairings, AUv3 support and optional Pro features including MIDI.\u2026 Read More New Software Synth, Natal, Turns Zodiac Signs Into Generative Music",
+      "website": "https://www.synthtopia.com/content/2026/12/30/new-software-synth-natal-turns-zodiac-signs-into-generative-music/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Synthtopia",
+      "queuedAt": "2026-12-31T20:25:18.748600+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Korg Electribe EMX-1 Workflow Comes To Ableton Live",
+      "description": "Sisas My Pai\u2019s ELECTRIBE MX brings the Korg Electribe EMX-1 workflow to Ableton Live 12, with five synth parts, drum sequencing, sample loading, pattern automation and MIDI control.\u2026 Read More Korg Electribe EMX-1 Workflow Comes To Ableton Live",
+      "website": "https://www.synthtopia.com/content/2026/12/30/korg-electribe-emx-1-workflow-comes-to-ableton-live/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Synthtopia",
+      "queuedAt": "2026-12-31T20:25:18.748619+00:00",
+      "reason": "review-source"
+    },
+    {
+      "name": "Agent Synth Is A New Open-Source Modular Music Environment With An AI Assistant",
+      "description": "Agent Synth is a free, open-source modular music environment with a visual patching system and an optional AI assistant for building sounds, automation and arrangements.\u2026 Read More Agent Synth Is A New Open-Source Modular Music Environment With An AI Assistant",
+      "website": "https://www.synthtopia.com/content/2026/12/29/agent-synth-is-a-new-open-source-modular-music-environment-with-an-ai-assistant/",
+      "category": "music",
+      "relevanceScore": 3,
+      "source": "Synthtopia",
+      "queuedAt": "2026-12-31T20:25:18.748627+00:00",
       "reason": "review-source"
     }
   ]
